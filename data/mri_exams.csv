@@ -1,0 +1,521 @@
+exam_id,exam_date,department,scanner_id,body_region,exam_type,patient_age,patient_sex,sequence_count,scan_minutes,contrast_used,tech_level,status,patient_score
+E00001,2026-06-04,Main Campus,MR-01,Pelvis,MRI Pelvis without contrast,71,M,12,71.1,False,Tech I,Completed,1
+E00002,2025-05-01,North Clinic,MR-05,Brain,MRI Brain without contrast,74,Other,12,46.3,False,Tech I,Completed,5
+E00003,2026-04-10,Cancer Center,MR-02,Spine,MRI Spine without contrast,11,Other,15,68.6,False,Lead,Completed,2
+E00004,2025-02-10,Childrens,MR-03,Cardiac,MRI Cardiac without contrast,44,Other,7,32.7,False,Lead,Completed,1
+E00005,2026-08-15,Main Campus,MR-06,Cardiac,MRI Cardiac with contrast,45,F,7,68.64152205474674,True,Tech III,Completed,4
+E00006,2026-05-24,North Clinic,MR-02,Spine,MRI Spine without contrast,56,Other,9,58.7,False,Lead,Completed,4
+E00007,,,MR-04,Breast,MRI Breast without contrast,69,M,8,33.2,False,Tech III,Completed,3
+E00008,2026-02-15,Cancer Center,MR-02,Brain,MRI Brain without contrast,15,M,16,104.3,False,Tech I,Completed,
+E00009,2025-09-16,North Clinic,MR-04,Knee,MRI Knee without contrast,60,M,6,37.0,False,Tech I,Completed,5
+E00010,2026-01-06,Main Campus,MR-03,Spine,MRI Spine without contrast,83,F,10,58.8,False,Tech III,Completed,5
+E00011,2025-07-19,Childrens,MR-05,Pelvis,MRI Pelvis without contrast,64,M,11,74.0,False,Tech I,Completed,4
+E00012,2025-08-14,Childrens,MR-05,Cardiac,MRI Cardiac with contrast,79,F,15,124.57021201276243,True,Tech III,Completed,4
+E00013,2026-10-14,North Clinic,MR-01,Spine,MRI Spine without contrast,21,F,7,55.6,False,Tech I,Completed,4
+E00014,2026-07-16,Cancer Center,MR-06,Cardiac,MRI Cardiac without contrast,14,Other,8,52.0,False,Tech II,Completed,1
+E00015,2026-07-12,North Clinic,MR-04,Shoulder,MRI Shoulder without contrast,85,Other,5,22.2,False,Lead,Completed,2
+E00016,2025-05-25,Main Campus,MR-05,Knee,MRI Knee without contrast,68,Other,4,35.6,False,Tech I,Completed,1
+E00017,2026-03-30,Main Campus,MR-03,Brain,MRI Brain with contrast,58,Other,10,50.82175926877032,True,Lead,Completed,5
+E00018,2025-05-05,North Clinic,MR-01,Shoulder,MRI Shoulder without contrast,28,Other,6,50.3,False,Tech I,No-show,3
+E00019,2026-02-12,Cancer Center,MR-02,Knee,MRI Knee without contrast,91,M,6,33.4,False,Lead,Completed,2
+E00020,2025-12-06,cancer center,MR-02,Breast,MRI Breast with contrast,14,F,11,57.17979685917871,True,Tech I,No-show,3
+E00021,2026-06-12,Childrens,MR-06,Knee,MRI Knee with contrast,24,M,5,56.35973637543462,True,Tech III,Completed,3
+E00022,2025-12-14,Childrens,MR-02,Spine,MRI Spine without contrast,6,Other,7,43.5,False,Tech I,Completed,4
+E00023,2025-07-02,North Clinic,MR-01,Abdomen,MRI Abdomen with contrast,65,Other,9,81.3108583956583,True,Lead,Completed,1
+E00024,2025-08-09,Cancer Center,MR-06,Cardiac,MRI Cardiac with contrast,82,F,16,100.44613933330223,True,Tech III,Completed,3
+E00025,2025-10-16,Cancer Center,MR-03,Knee,MRI Knee with contrast,58,F,6,47.552276802157536,True,Tech III,Completed,3
+E00026,2025-07-25,Main Campus,MR-02,Pelvis,MRI Pelvis with contrast,52,Other,10,56.65332783919771,True,Tech I,Completed,1
+E00027,2026-09-03,North Clinic,MR-03,Abdomen,MRI Abdomen without contrast,80,Other,7,45.4,False,Lead,Cancelled,3
+E00028,2026-10-15,North Clinic,MR-01,Knee,MRI Knee without contrast,81,F,4,33.4,False,Tech II,Completed,1
+E00029,2025-03-18,Main Campus,MR-06,Abdomen,MRI Abdomen with contrast,84,M,7,62.65199814229771,True,Lead,Completed,2
+E00030,2025-09-18,North Clinic,MR-04,Cardiac,MRI Cardiac without contrast,8,M,10,68.5,False,Tech I,Cancelled,3
+E00031,2026-07-17,Cancer Center,MR-04,Shoulder,MRI Shoulder without contrast,10,Other,6,40.8,False,Lead,Completed,1
+E00032,2026-10-09,Childrens,MR-04,Breast,MRI Breast with contrast,51,F,9,51.374861780111914,True,Lead,Completed,1
+E00033,2025-12-13,main campus,MR-01,Cardiac,MRI Cardiac without contrast,38,M,8,44.6,False,Lead,Completed,1
+E00034,2025-10-20,Childrens,MR-05,Spine,MRI Spine without contrast,41,F,12,81.9,False,Lead,Completed,2
+E00035,2026-09-22,Main Campus,MR-05,Breast,MRI Breast without contrast,17,F,14,82.2,False,Tech III,Completed,3
+E00036,2025-03-18,Cancer Center,MR-03,Abdomen,MRI Abdomen with contrast,58,M,16,86.40836291038856,True,Tech II,Completed,4
+E00037,2026-02-27,North Clinic,MR-01,Spine,MRI Spine with contrast,64,M,14,65.88357568154919,True,Tech III,Completed,5
+E00038,2025-01-23,Childrens,MR-04,Shoulder,MRI Shoulder with contrast,76,M,5,44.41836686685261,,Lead,Completed,4
+E00039,2026-10-25,North Clinic,MR-01,Cardiac,MRI Cardiac without contrast,17,F,9,60.0,False,Tech I,Completed,4
+E00040,2026-08-20,Main Campus,MR-01,Abdomen,MRI Abdomen without contrast,69,M,16,74.8,False,Tech III,Completed,3
+E00041,2025-01-23,Cancer Center,MR-04,Shoulder,MRI Shoulder without contrast,48,F,5,30.1,False,Tech III,Cancelled,4
+E00042,2025-11-16,Main Campus,MR-03,Breast,MRI Breast without contrast,14,Other,12,57.3,False,Tech II,Completed,2
+E00043,2026-09-03,Cancer Center,MR-04,Cardiac,MRI Cardiac without contrast,92,M,16,63.2,False,Tech I,Completed,1
+E00044,2026-03-30,Cancer Center,MR-04,Pelvis,MRI Pelvis with contrast,16,Other,16,123.41893687783383,True,Tech II,Completed,1
+E00045,2026-07-09,Main Campus,MR-04,Pelvis,MRI Pelvis without contrast,4,Other,10,69.1,False,Lead,Completed,2
+E00046,2025-10-06,Main Campus,MR-06,Breast,MRI Breast with contrast,41,M,7,57.04941451752833,True,Tech I,Completed,5
+E00047,2026-05-24,Cancer Center,MR-05,Shoulder,MRI Shoulder with contrast,31,M,7,64.01046820830881,True,Lead,Completed,3
+E00048,2026-07-12,Main Campus,MR-03,Spine,MRI Spine without contrast,80,F,12,76.9,False,Lead,Completed,4
+E00049,2025-10-14,Main Campus,MR-04,Cardiac,MRI Cardiac with contrast,32,F,8,61.34108618758122,True,Tech II,Completed,3
+E00050,,North Clinic,MR-02,Shoulder,MRI Shoulder without contrast,58,M,7,34.7,False,Tech III,Completed,1
+E00051,2026-09-10,Childrens,MR-05,Spine,MRI Spine with contrast,45,F,15,126.50173747801159,True,Tech III,Completed,1
+E00052,2026-01-16,Main Campus,MR-04,Brain,MRI Brain with contrast,71,M,10,60.339551535505194,True,Tech I,Completed,3
+E00053,2025-11-11,Childrens,MR-03,Knee,MRI Knee without contrast,54,M,4,29.4,,Tech III,Completed,1
+E00054,2026-02-20,North Clinic,MR-01,Shoulder,MRI Shoulder without contrast,7,Other,7,31.6,False,Lead,Completed,3
+E00055,2026-05-18,North Clinic,MR-01,Pelvis,MRI Pelvis without contrast,62,M,8,36.1,False,Lead,Completed,2
+E00056,2025-08-12,North Clinic,MR-03,Knee,MRI Knee without contrast,16,F,5,36.1,False,Tech II,Completed,
+E00057,2025-09-13,Childrens,MR-01,Brain,MRI Brain without contrast,1,Other,11,48.7,False,Lead,Completed,3
+E00058,2026-03-17,Cancer Center,MR-01,Cardiac,MRI Cardiac without contrast,82,F,13,91.2,False,Tech III,No-show,4
+E00059,2025-04-23,Main Campus,MR-02,Spine,MRI Spine with contrast,88,Other,14,114.94242772580576,True,Tech I,Completed,4
+E00060,2026-06-03,Cancer Center,MR-02,Abdomen,MRI Abdomen with contrast,82,M,15,82.83572295115601,True,Lead,Completed,3
+E00061,2025-04-18,Cancer Center,MR-03,Abdomen,MRI Abdomen with contrast,34,M,14,75.76154917128028,True,Tech II,Completed,5
+E00062,2025-11-14,Main Campus,MR-06,Pelvis,MRI Pelvis without contrast,1,Other,13,61.3,False,Tech II,Completed,5
+E00063,2025-02-25,North Clinic,MR-03,Breast,MRI Breast without contrast,69,F,11,75.7,False,Tech III,Completed,
+E00064,2025-05-29,North Clinic,MR-01,Knee,MRI Knee with contrast,8,Other,7,46.515027734904606,True,Tech III,Completed,3
+E00065,2026-02-20,Main Campus,MR-01,Cardiac,MRI Cardiac without contrast,79,Other,14,87.8,False,Tech II,Completed,2
+E00066,2026-10-03,North Clinic,MR-06,Breast,MRI Breast with contrast,69,F,15,104.0524451832012,True,Lead,No-show,
+E00067,2025-09-27,North Clinic,MR-06,Cardiac,MRI Cardiac with contrast,67,M,16,92.15281690220733,True,Tech II,Completed,3
+E00068,2026-09-08,Childrens,MR-06,Brain,MRI Brain with contrast,1,F,9,71.29186316625412,True,Tech II,Completed,5
+E00069,2025-04-20,North Clinic,MR-01,Abdomen,MRI Abdomen without contrast,4,F,12,69.9,False,Tech I,Cancelled,2
+E00070,2026-11-12,North Clinic,MR-04,Spine,MRI Spine without contrast,14,F,7,54.1,False,Tech I,Completed,
+E00071,2026-10-24,Childrens,MR-03,Brain,MRI Brain without contrast,33,M,16,66.2,False,Tech III,Completed,3
+E00072,2025-12-22,Main Campus,MR-01,Cardiac,MRI Cardiac without contrast,74,M,15,98.6,False,Tech I,Completed,1
+E00073,2026-05-22,Cancer Center,MR-03,Shoulder,MRI Shoulder without contrast,28,Other,4,20.8,False,Tech II,Completed,5
+E00074,2025-03-30,Childrens,MR-04,Spine,MRI Spine without contrast,70,Other,14,93.5,False,Tech II,Completed,1
+E00075,2026-07-22,North Clinic,MR-03,Knee,MRI Knee without contrast,75,F,4,24.4,False,Lead,Completed,2
+E00076,2025-12-01,North Clinic,MR-02,Shoulder,MRI Shoulder without contrast,34,Other,6,35.3,False,Tech II,Completed,3
+E00077,2025-04-20,Cancer Center,MR-04,Spine,MRI Spine with contrast,89,F,8,79.63292596767874,True,Tech III,Completed,4
+E00078,2026-10-25,Cancer Center,MR-06,Brain,MRI Brain with contrast,90,Other,15,102.32284245103627,True,Tech II,Completed,2
+E00079,2026-10-07,Cancer Center,MR-04,Spine,MRI Spine without contrast,67,Other,11,55.1,False,Tech II,Completed,4
+E00080,2025-06-14,Main Campus,MR-05,Pelvis,MRI Pelvis without contrast,59,Other,12,85.6,False,Lead,Completed,2
+E00081,2026-02-06,Cancer Center,MR-06,Brain,MRI Brain without contrast,8,M,11,63.1,False,Lead,Completed,1
+E00082,2026-06-24,Main Campus,MR-01,Brain,MRI Brain with contrast,82,F,12,88.80175252744239,True,Tech II,Completed,4
+E00083,2025-08-24,North Clinic,MR-06,Pelvis,MRI Pelvis without contrast,24,M,12,65.0,,Tech III,Completed,4
+E00084,2025-11-07,Main Campus,MR-03,Shoulder,MRI Shoulder without contrast,18,Other,6,37.0,False,Tech I,Completed,1
+E00085,2026-04-08,North Clinic,MR-05,Brain,MRI Brain with contrast,22,Other,7,53.915119372195534,True,Tech I,Completed,2
+E00086,2025-08-28,Main Campus,MR-04,Abdomen,MRI Abdomen with contrast,19,Other,9,68.28586165541623,True,Lead,Completed,4
+E00087,2025-03-19,Cancer Center,MR-05,Brain,MRI Brain with contrast,6,Other,11,76.85300542837511,True,Tech III,Completed,3
+E00088,2026-01-10,North Clinic,MR-03,Cardiac,MRI Cardiac without contrast,56,M,8,36.3,False,Tech I,Completed,5
+E00089,2025-07-28,Childrens,MR-03,Abdomen,MRI Abdomen without contrast,17,Other,13,68.5,False,Tech I,Completed,1
+E00090,2026-05-02,Childrens,MR-05,Breast,MRI Breast without contrast,49,Other,12,66.4,False,Tech I,Completed,1
+E00091,2025-04-14,North Clinic,MR-03,Brain,MRI Brain without contrast,72,Other,13,76.3,False,Tech III,Completed,1
+E00092,2025-05-02,Main Campus,MR-04,Breast,MRI Breast with contrast,9,F,6,54.938585206406756,True,Tech II,Completed,4
+E00093,2025-01-10,North Clinic,MR-02,Breast,MRI Breast without contrast,16,F,7,44.3,False,Tech III,Cancelled,1
+E00094,2026-10-06,North Clinic,MR-03,Shoulder,MRI Shoulder without contrast,7,Other,5,39.5,False,Tech I,Completed,4
+E00095,2026-08-12,Cancer Center,MR-01,Spine,MRI Spine without contrast,47,Other,10,63.6,False,Lead,Completed,4
+E00096,2026-10-29,Childrens,MR-01,Breast,MRI Breast without contrast,20,Other,13,96.1,False,Lead,Completed,5
+E00097,2025-09-27,cancer center,MR-01,Breast,MRI Breast without contrast,37,F,12,75.6,False,Tech II,Completed,2
+E00098,2025-08-28,Cancer Center,MR-02,Cardiac,MRI Cardiac without contrast,33,Other,7,43.9,False,Lead,Completed,1
+E00099,2026-05-04,Childrens,MR-02,Spine,MRI Spine without contrast,90,M,11,71.6,False,Tech III,Completed,2
+E00100,2025-12-20,Main Campus,MR-05,Knee,MRI Knee with contrast,63,Other,7,51.0274246054466,True,Tech III,No-show,5
+E00101,2025-07-25,North Clinic,MR-05,Abdomen,MRI Abdomen without contrast,48,Other,13,88.1,False,Tech I,Completed,4
+E00102,2026-02-07,Main Campus,MR-06,Breast,MRI Breast without contrast,29,F,7,37.4,False,Tech III,Completed,2
+E00103,2025-01-06,Cancer Center,MR-06,Brain,MRI Brain without contrast,14,M,6,41.7,False,Tech III,Completed,3
+E00104,2026-04-25,North Clinic,MR-02,Spine,MRI Spine without contrast,10,Other,12,51.6,False,Tech II,No-show,2
+E00105,2025-08-28,Cancer Center,MR-01,Cardiac,MRI Cardiac without contrast,24,Other,12,83.8,False,Tech II,Completed,3
+E00106,2026-05-18,Childrens,MR-05,Knee,MRI Knee with contrast,8,Other,7,46.50990352627362,True,Tech II,Completed,4
+E00107,2025-09-02,Childrens,MR-02,Cardiac,MRI Cardiac without contrast,8,Other,7,34.5,False,Tech II,Completed,1
+E00108,2025-10-21,Main Campus,MR-03,Brain,MRI Brain without contrast,74,F,14,67.1,False,Tech II,Completed,4
+E00109,2025-05-21,Cancer Center,MR-01,Shoulder,MRI Shoulder without contrast,89,Other,5,37.4,False,Tech I,Completed,2
+E00110,2025-05-17,Main Campus,MR-03,Pelvis,MRI Pelvis without contrast,5,F,16,108.9,False,Tech I,Completed,3
+E00111,2026-08-14,Childrens,MR-06,Cardiac,MRI Cardiac without contrast,64,M,7,35.2,False,Tech II,Completed,1
+E00112,2025-01-31,Childrens,MR-03,Shoulder,MRI Shoulder without contrast,3,Other,5,32.5,False,Lead,Completed,
+E00113,2026-05-21,North Clinic,MR-02,Shoulder,MRI Shoulder without contrast,70,Other,4,22.6,False,Tech II,Completed,3
+E00114,2026-09-10,Cancer Center,MR-03,Cardiac,MRI Cardiac without contrast,44,M,8,57.1,False,Tech III,Cancelled,4
+E00115,2026-06-14,Cancer Center,MR-06,Breast,MRI Breast without contrast,2,M,15,102.7,False,Tech II,Completed,3
+E00116,2026-04-10,Cancer Center,MR-03,Pelvis,MRI Pelvis without contrast,87,Other,14,84.3,False,Tech I,Completed,1
+E00117,2025-05-04,Main Campus,MR-03,Spine,MRI Spine with contrast,11,M,14,59.79418878313324,True,Tech II,Completed,
+E00118,2026-07-14,Childrens,MR-06,Spine,MRI Spine without contrast,50,F,10,73.6,False,Tech III,Completed,4
+E00119,2026-01-28,Childrens,MR-02,Abdomen,MRI Abdomen without contrast,42,Other,13,84.2,False,Tech III,Completed,4
+E00120,2026-02-02,Childrens,MR-02,Shoulder,MRI Shoulder without contrast,87,Other,4,19.6,False,Lead,Completed,3
+E00121,2026-05-02,Main Campus,MR-04,Pelvis,MRI Pelvis with contrast,71,Other,9,75.811936417145,True,Lead,Completed,2
+E00122,2025-10-22,Cancer Center,MR-05,Knee,MRI Knee without contrast,50,Other,6,46.9,False,Lead,Completed,3
+E00123,2025-12-05,Cancer Center,MR-02,Cardiac,MRI Cardiac without contrast,55,F,14,65.3,,Tech III,Completed,5
+E00124,2026-03-17,Cancer Center,MR-04,Cardiac,MRI Cardiac without contrast,2,Other,14,92.1,False,Tech II,Completed,3
+E00125,2026-05-14,North Clinic,MR-06,Breast,MRI Breast without contrast,68,Other,12,77.8,False,Tech II,Completed,5
+E00126,2025-12-18,Main Campus,MR-02,Pelvis,MRI Pelvis without contrast,68,M,7,51.3,False,Tech II,Completed,5
+E00127,2025-02-13,Childrens,MR-06,Shoulder,MRI Shoulder without contrast,71,F,4,30.7,False,Lead,Completed,1
+E00128,2026-06-11,Childrens,MR-02,Brain,MRI Brain without contrast,21,Other,9,44.6,False,Tech I,Completed,5
+E00129,2026-08-16,Main Campus,MR-03,Spine,MRI Spine with contrast,81,F,14,89.60621294726431,True,Tech I,Completed,2
+E00130,2026-03-27,Cancer Center,MR-02,Shoulder,MRI Shoulder without contrast,76,F,7,28.7,False,Lead,Completed,
+E00131,2026-02-28,Cancer Center,MR-01,Breast,MRI Breast without contrast,23,F,13,92.0,False,Tech II,Completed,4
+E00132,2025-05-07,Cancer Center,MR-04,Abdomen,MRI Abdomen without contrast,37,M,11,48.0,False,Tech I,Completed,3
+E00133,2025-05-11,North Clinic,MR-02,Brain,MRI Brain without contrast,48,M,8,37.6,False,Lead,Completed,4
+E00134,2025-09-25,Cancer Center,MR-02,Shoulder,MRI Shoulder without contrast,52,Other,7,40.9,False,Tech II,No-show,4
+E00135,2025-05-29,Cancer Center,MR-02,Spine,MRI Spine without contrast,42,F,7,42.2,False,Tech I,Completed,4
+E00136,2026-02-13,Main Campus,MR-06,Pelvis,MRI Pelvis without contrast,81,F,10,48.7,False,Tech II,Completed,4
+E00137,2025-09-12,Main Campus,MR-02,Pelvis,MRI Pelvis without contrast,38,F,16,102.2,False,Tech II,Cancelled,4
+E00138,2026-07-20,Childrens,MR-04,Brain,MRI Brain without contrast,92,Other,15,62.3,False,Lead,Completed,2
+E00139,2026-08-23,Childrens,MR-01,Pelvis,MRI Pelvis without contrast,41,F,7,53.6,False,Tech III,No-show,1
+E00140,2026-03-11,North Clinic,MR-06,Spine,MRI Spine without contrast,81,M,12,90.4,False,Tech II,Completed,3
+E00141,2026-10-15,Childrens,MR-03,Knee,MRI Knee without contrast,45,M,5,26.4,False,Tech III,Completed,3
+E00142,2026-04-01,,MR-06,Knee,MRI Knee without contrast,19,Other,7,45.2,False,Tech III,Completed,3
+E00143,2025-07-31,Cancer Center,MR-01,Spine,MRI Spine without contrast,8,M,8,50.3,False,Tech I,Cancelled,3
+E00144,2025-02-16,Childrens,MR-01,Abdomen,MRI Abdomen without contrast,92,M,7,34.0,False,Tech III,Completed,
+E00145,2025-10-20,Main Campus,MR-06,Cardiac,MRI Cardiac without contrast,4,F,13,58.8,False,Tech II,Completed,3
+E00146,2026-09-24,Main Campus,MR-02,Pelvis,MRI Pelvis with contrast,48,F,16,107.4208037442311,True,Tech III,Completed,2
+E00147,2026-05-22,Cancer Center,MR-06,Shoulder,MRI Shoulder with contrast,11,F,4,46.19734297691935,True,Tech II,Completed,2
+E00148,2026-01-17,Cancer Center,MR-05,Cardiac,MRI Cardiac without contrast,55,F,12,46.6,False,Tech I,Completed,
+E00149,2025-10-30,North Clinic,MR-05,Breast,MRI Breast without contrast,26,M,7,42.8,False,Tech III,Completed,
+E00150,2025-03-03,Cancer Center,MR-05,Cardiac,MRI Cardiac without contrast,54,M,14,101.5,False,Tech II,Completed,3
+E00151,2026-08-16,Cancer Center,MR-02,Pelvis,MRI Pelvis without contrast,73,M,16,58.3,False,Tech I,Completed,5
+E00152,2026-11-18,Childrens,MR-05,Knee,MRI Knee without contrast,74,Other,5,30.8,False,Tech I,Completed,4
+E00153,2026-06-12,Main Campus,MR-02,Spine,MRI Spine without contrast,73,M,8,58.9,False,Tech II,Completed,4
+E00154,2025-05-19,North Clinic,MR-05,Brain,MRI Brain without contrast,15,Other,6,31.4,False,Tech II,Completed,1
+E00155,2026-01-01,North Clinic,MR-03,Pelvis,MRI Pelvis without contrast,71,M,16,57.9,False,Tech I,Completed,1
+E00156,2025-04-24,Cancer Center,MR-03,Shoulder,MRI Shoulder with contrast,88,Other,5,50.58731656829812,True,Tech II,Completed,
+E00157,2026-05-11,Childrens,MR-06,Abdomen,MRI Abdomen without contrast,87,Other,10,70.3,False,Lead,Completed,1
+E00158,2026-10-02,North Clinic,MR-04,Cardiac,MRI Cardiac without contrast,43,Other,15,82.8,False,Tech III,Completed,
+E00159,2026-10-09,Cancer Center,MR-05,Brain,MRI Brain without contrast,34,M,13,61.4,False,Tech II,Cancelled,2
+E00160,2025-09-01,Main Campus,MR-03,Brain,MRI Brain without contrast,47,Other,7,54.6,False,Tech II,Completed,2
+E00161,2025-08-29,Cancer Center,MR-06,Breast,MRI Breast without contrast,59,M,11,72.9,False,Tech III,Completed,2
+E00162,2025-03-23,Childrens,MR-03,Spine,MRI Spine with contrast,89,M,10,64.28859624992532,True,Tech I,Completed,3
+E00163,2025-01-21,North Clinic,MR-03,Pelvis,MRI Pelvis without contrast,65,Other,10,72.7,False,Tech II,Cancelled,4
+E00164,2025-10-05,childrens,MR-02,Brain,MRI Brain without contrast,42,M,15,55.2,False,Tech I,Completed,1
+E00165,2026-09-20,Cancer Center,MR-04,Cardiac,MRI Cardiac without contrast,2,F,16,102.7,False,Tech III,Completed,4
+E00166,2025-04-03,North Clinic,MR-05,Breast,MRI Breast without contrast,72,F,11,45.6,False,Tech III,Completed,3
+E00167,2026-04-10,Childrens,MR-02,Abdomen,MRI Abdomen without contrast,33,F,13,87.5,False,Tech I,Completed,3
+E00168,2026-07-11,Main Campus,MR-05,Pelvis,MRI Pelvis with contrast,47,Other,16,83.29912242717671,True,Tech II,Cancelled,5
+E00169,2026-02-03,Cancer Center,MR-06,Knee,MRI Knee without contrast,2,F,6,41.9,False,Lead,Completed,3
+E00170,2026-03-21,North Clinic,MR-06,Pelvis,MRI Pelvis with contrast,36,M,15,91.35566765255858,True,Lead,Completed,3
+E00171,2026-05-13,Childrens,MR-05,Knee,MRI Knee without contrast,58,F,6,44.9,False,Tech II,Cancelled,2
+E00172,2025-06-05,Childrens,MR-05,Pelvis,MRI Pelvis with contrast,46,F,13,78.94823134960225,True,Lead,Completed,1
+E00173,2025-08-29,Childrens,MR-02,Breast,MRI Breast with contrast,74,M,11,81.96675123884911,True,Tech I,Completed,1
+E00174,2025-08-18,,MR-01,Pelvis,MRI Pelvis with contrast,68,M,7,42.65810304622469,True,Tech I,Completed,2
+E00175,2025-10-03,,MR-04,Shoulder,MRI Shoulder without contrast,72,M,5,35.3,False,Tech III,Cancelled,
+E00176,2025-10-03,Cancer Center,MR-02,Brain,MRI Brain without contrast,50,M,14,65.7,False,Tech II,Completed,3
+E00177,2026-11-11,Cancer Center,MR-01,Brain,MRI Brain with contrast,52,Other,14,111.60907723978139,True,Lead,Completed,5
+E00178,2026-01-25,Cancer Center,MR-05,Pelvis,MRI Pelvis without contrast,35,Other,15,58.0,False,Tech III,Completed,4
+E00179,2025-08-15,Childrens,MR-05,Shoulder,MRI Shoulder without contrast,27,Other,6,35.6,False,Tech III,Completed,1
+E00180,2026-03-15,Main Campus,MR-03,Knee,MRI Knee with contrast,46,Other,7,55.057953826637906,True,Tech III,Completed,2
+E00181,2026-06-14,Cancer Center,MR-02,Spine,MRI Spine with contrast,80,M,10,89.9931458409604,True,Lead,Completed,2
+E00182,2025-11-28,North Clinic,MR-06,Brain,MRI Brain without contrast,64,F,6,36.0,False,Lead,Completed,3
+E00183,2026-09-15,Childrens,MR-02,Pelvis,MRI Pelvis without contrast,80,F,13,63.5,False,Tech III,Completed,3
+E00184,2026-10-21,Cancer Center,MR-04,Shoulder,MRI Shoulder without contrast,90,M,4,21.5,False,Lead,Completed,1
+E00185,2026-02-16,Main Campus,MR-04,Spine,MRI Spine without contrast,16,F,13,58.0,False,Tech I,Completed,3
+E00186,2025-02-26,North Clinic,MR-04,Brain,MRI Brain with contrast,7,Other,7,62.042775977775804,True,Tech III,Completed,4
+E00187,2026-02-09,Childrens,MR-02,Brain,MRI Brain with contrast,49,M,14,75.83040542481275,True,Tech III,Completed,4
+E00188,2025-12-16,Cancer Center,MR-01,Shoulder,MRI Shoulder with contrast,69,F,5,45.3422455203773,True,Tech III,Completed,5
+E00189,2025-07-28,Cancer Center,MR-01,Abdomen,MRI Abdomen with contrast,7,F,13,80.92461623945479,True,Tech I,Completed,1
+E00190,2025-06-12,Childrens,MR-02,Cardiac,MRI Cardiac with contrast,12,F,14,97.50805582954375,True,Tech III,Cancelled,2
+E00191,2025-10-28,North Clinic,MR-06,Cardiac,MRI Cardiac without contrast,20,M,8,62.0,False,Tech III,Completed,5
+E00192,2025-04-06,Childrens,MR-06,Shoulder,MRI Shoulder with contrast,52,F,5,39.099746271668664,True,Tech III,Completed,2
+E00193,2025-07-25,Cancer Center,MR-01,Shoulder,MRI Shoulder without contrast,26,F,4,23.8,False,Tech II,Completed,3
+E00194,2025-12-08,North Clinic,MR-02,Abdomen,MRI Abdomen with contrast,15,M,15,67.3437481421531,True,Lead,Completed,4
+E00195,2026-10-25,Main Campus,MR-03,Spine,MRI Spine without contrast,85,Other,15,73.5,False,Tech II,Completed,4
+E00196,2025-09-02,North Clinic,MR-03,Spine,MRI Spine without contrast,60,F,16,109.4,False,Tech I,Completed,4
+E00197,2026-07-02,North Clinic,MR-04,Abdomen,MRI Abdomen without contrast,90,Other,9,46.4,False,Tech II,Completed,1
+E00198,2025-03-28,Main Campus,MR-05,Knee,MRI Knee with contrast,91,F,6,62.442413931944685,True,Tech I,Completed,2
+E00199,2026-04-18,North Clinic,MR-04,Pelvis,MRI Pelvis without contrast,53,F,6,34.0,False,Tech II,Completed,2
+E00200,2025-01-03,Childrens,MR-03,Knee,MRI Knee with contrast,9,Other,6,58.74898536649667,True,Tech II,Completed,4
+E00201,2026-05-20,Childrens,MR-03,Brain,MRI Brain without contrast,7,Other,12,52.1,False,Tech II,Completed,4
+E00202,2025-09-16,Main Campus,MR-05,Breast,MRI Breast without contrast,31,M,14,71.6,False,Tech I,Completed,2
+E00203,2026-10-31,Cancer Center,MR-04,Breast,MRI Breast without contrast,40,F,16,102.5,False,Tech I,Completed,3
+E00204,2026-04-23,North Clinic,MR-02,Cardiac,MRI Cardiac without contrast,90,M,15,69.3,False,Tech II,Completed,3
+E00205,2026-01-07,Cancer Center,MR-04,Shoulder,MRI Shoulder without contrast,40,M,4,29.4,False,Tech II,Completed,3
+E00206,2025-09-14,North Clinic,MR-05,Breast,MRI Breast without contrast,86,M,6,42.5,False,Tech III,Completed,1
+E00207,2026-01-20,Childrens,MR-03,Breast,MRI Breast with contrast,89,F,15,82.9583429069684,True,Tech I,Completed,1
+E00208,2025-05-21,Cancer Center,MR-02,Breast,MRI Breast without contrast,76,Other,14,99.5,False,Lead,Completed,
+E00209,2025-03-28,Cancer Center,MR-03,Abdomen,MRI Abdomen without contrast,89,M,9,46.6,False,Lead,Completed,4
+E00210,2025-11-16,North Clinic,MR-03,Pelvis,MRI Pelvis without contrast,89,F,9,56.5,False,Lead,Completed,5
+E00211,2026-04-29,Cancer Center,MR-05,Pelvis,MRI Pelvis without contrast,53,Other,12,49.2,False,Tech III,Completed,2
+E00212,2026-02-10,Main Campus,MR-04,Knee,MRI Knee with contrast,2,F,7,62.01723291521011,True,Tech III,Completed,3
+E00213,2025-11-11,Cancer Center,MR-06,Pelvis,MRI Pelvis with contrast,16,M,9,77.46404140842971,True,Tech III,Completed,2
+E00214,2026-11-17,North Clinic,MR-01,Breast,MRI Breast without contrast,53,F,11,54.5,False,Tech II,Completed,3
+E00215,2025-09-02,North Clinic,MR-06,Breast,MRI Breast without contrast,49,M,15,97.6,False,Lead,Completed,3
+E00216,2026-01-04,North Clinic,MR-01,Abdomen,MRI Abdomen without contrast,16,M,15,88.7,False,Lead,Completed,1
+E00217,2025-04-24,Main Campus,MR-03,Knee,MRI Knee without contrast,68,Other,4,35.6,False,Tech II,Completed,3
+E00218,2025-04-02,Main Campus,MR-04,Brain,MRI Brain with contrast,29,Other,8,46.73911991524756,True,Tech I,Completed,4
+E00219,2026-09-25,North Clinic,MR-02,Pelvis,MRI Pelvis without contrast,37,F,10,42.4,False,Tech I,Completed,3
+E00220,2026-09-20,Childrens,MR-06,Shoulder,MRI Shoulder without contrast,81,Other,5,35.5,False,Tech III,Completed,1
+E00221,2026-03-08,Main Campus,MR-02,Knee,MRI Knee without contrast,47,M,6,47.1,False,Tech I,Completed,4
+E00222,2025-09-15,Childrens,MR-05,Pelvis,MRI Pelvis without contrast,56,Other,8,58.3,False,Tech II,Completed,2
+E00223,2025-03-30,Main Campus,MR-01,Knee,MRI Knee with contrast,42,M,4,36.38907107022429,True,Lead,Completed,1
+E00224,2026-08-09,North Clinic,MR-06,Shoulder,MRI Shoulder with contrast,7,M,5,48.44018145040119,True,Tech II,Cancelled,4
+E00225,,Cancer Center,MR-05,Cardiac,MRI Cardiac without contrast,29,Other,13,74.9,False,Tech I,Completed,2
+E00226,2025-08-13,Main Campus,MR-04,Spine,MRI Spine without contrast,34,F,9,59.1,False,Tech I,Completed,1
+E00227,2026-06-07,North Clinic,MR-01,Spine,MRI Spine without contrast,72,Other,7,37.6,False,Tech I,Cancelled,4
+E00228,2025-07-11,Main Campus,MR-06,Brain,MRI Brain without contrast,27,Other,15,70.9,False,Tech I,Completed,4
+E00229,2025-04-14,North Clinic,MR-02,Spine,MRI Spine without contrast,64,Other,11,66.7,False,Tech III,No-show,3
+E00230,2026-02-22,North Clinic,MR-06,Shoulder,MRI Shoulder with contrast,11,F,4,38.57364975800846,True,Tech I,Completed,5
+E00231,2025-09-16,Childrens,MR-02,Knee,MRI Knee without contrast,57,F,7,47.0,False,Lead,No-show,3
+E00232,2025-09-02,Childrens,MR-03,Pelvis,MRI Pelvis with contrast,55,Other,9,48.90712802341432,True,Tech I,Completed,1
+E00233,2026-06-16,North Clinic,MR-01,Spine,MRI Spine without contrast,92,M,8,36.1,False,Tech I,Completed,1
+E00234,2025-01-29,Cancer Center,MR-06,Cardiac,MRI Cardiac without contrast,83,Other,8,55.5,False,Tech I,Completed,2
+E00235,2026-07-25,Main Campus,MR-03,Spine,MRI Spine without contrast,58,F,10,44.6,False,Tech III,Completed,4
+E00236,2025-11-27,Main Campus,MR-01,Breast,MRI Breast without contrast,27,M,8,48.2,False,Tech III,Completed,1
+E00237,2025-05-28,Childrens,MR-05,Brain,MRI Brain without contrast,75,F,7,50.5,False,Tech III,Completed,1
+E00238,2025-09-15,North Clinic,MR-02,Abdomen,MRI Abdomen without contrast,22,M,8,59.4,False,Tech I,Completed,2
+E00239,2025-04-12,cancer center,MR-04,Shoulder,MRI Shoulder without contrast,63,F,7,49.8,False,Lead,Completed,3
+E00240,2026-01-05,Main Campus,MR-01,Breast,MRI Breast with contrast,66,F,13,108.35828437807157,True,Tech II,Completed,2
+E00241,2025-09-29,Childrens,MR-04,Breast,MRI Breast with contrast,81,M,12,76.70648854303984,True,Tech III,Completed,4
+E00242,2025-02-02,Main Campus,MR-02,Pelvis,MRI Pelvis with contrast,84,M,13,77.70879796948641,True,Tech III,Cancelled,2
+E00243,2026-04-15,,MR-03,Brain,MRI Brain without contrast,57,F,11,70.4,False,Tech III,No-show,1
+E00244,2025-03-09,Main Campus,MR-06,Pelvis,MRI Pelvis without contrast,28,Other,7,42.0,False,Tech II,Completed,5
+E00245,2026-02-27,Childrens,MR-02,Shoulder,MRI Shoulder without contrast,1,F,7,41.0,False,Tech III,Completed,1
+E00246,2026-03-03,North Clinic,MR-03,Cardiac,MRI Cardiac without contrast,8,F,14,85.8,False,Tech II,Completed,2
+E00247,2026-02-22,North Clinic,MR-01,Cardiac,MRI Cardiac without contrast,38,F,10,73.3,False,Tech II,Completed,4
+E00248,2026-06-28,Main Campus,MR-02,Breast,MRI Breast with contrast,56,F,12,100.03413263750734,True,Tech III,Completed,3
+E00249,2025-02-28,Childrens,MR-01,Breast,MRI Breast with contrast,57,M,10,80.06301931469622,True,Tech II,Completed,4
+E00250,2025-05-18,North Clinic,MR-04,Pelvis,MRI Pelvis without contrast,85,M,9,65.2,False,Tech II,Completed,2
+E00251,2026-04-26,Cancer Center,MR-06,Shoulder,MRI Shoulder without contrast,56,M,4,18.4,False,Lead,Cancelled,3
+E00252,2026-10-12,Childrens,MR-03,Brain,MRI Brain without contrast,84,M,8,41.9,False,Tech I,Completed,5
+E00253,2025-03-13,Cancer Center,MR-02,Cardiac,MRI Cardiac without contrast,30,F,15,61.6,False,Tech II,Completed,2
+E00254,2026-05-06,Childrens,MR-02,Brain,MRI Brain with contrast,34,F,7,63.35356943855798,True,Tech I,Cancelled,3
+E00255,2026-03-09,Main Campus,MR-04,Abdomen,MRI Abdomen with contrast,13,F,11,66.58393455782353,True,Tech II,Cancelled,1
+E00256,2025-07-17,Cancer Center,MR-02,Cardiac,MRI Cardiac without contrast,34,Other,9,59.6,False,Tech III,Cancelled,2
+E00257,2025-07-29,Cancer Center,MR-04,Brain,MRI Brain with contrast,44,Other,6,44.69793311937717,True,Tech III,Completed,3
+E00258,2025-08-31,Main Campus,MR-01,Pelvis,MRI Pelvis without contrast,65,Other,10,42.9,False,Tech III,Completed,2
+E00259,2026-11-16,Cancer Center,MR-06,Cardiac,MRI Cardiac without contrast,54,Other,7,29.6,False,Lead,No-show,4
+E00260,2026-07-25,Childrens,MR-06,Pelvis,MRI Pelvis without contrast,9,Other,7,46.5,False,Lead,Completed,4
+E00261,2025-11-20,North Clinic,MR-02,Spine,MRI Spine with contrast,23,M,7,58.618875334265084,True,Lead,Cancelled,5
+E00262,2026-01-31,Main Campus,MR-04,Pelvis,MRI Pelvis without contrast,51,Other,9,52.1,False,Tech II,No-show,2
+E00263,2026-06-10,Childrens,MR-03,Shoulder,MRI Shoulder without contrast,23,Other,7,35.6,False,Tech III,Completed,2
+E00264,2025-09-18,,MR-03,Shoulder,MRI Shoulder without contrast,35,M,4,35.5,False,Tech III,Completed,1
+E00265,2025-02-23,North Clinic,MR-03,Breast,MRI Breast without contrast,65,Other,9,38.6,False,Lead,Completed,2
+E00266,2025-05-23,North Clinic,MR-05,Knee,MRI Knee with contrast,59,M,6,55.05886196522887,True,Lead,No-show,5
+E00267,2025-01-27,Childrens,MR-01,Shoulder,MRI Shoulder without contrast,26,M,6,29.4,False,Tech III,Completed,1
+E00268,2025-11-16,Childrens,MR-05,Breast,MRI Breast without contrast,67,F,16,110.9,False,Lead,Completed,3
+E00269,2026-04-18,Main Campus,MR-01,Shoulder,MRI Shoulder with contrast,24,Other,6,56.88792076229338,True,Tech III,Completed,4
+E00270,2025-03-20,Cancer Center,MR-05,Shoulder,MRI Shoulder without contrast,24,M,4,27.0,False,Tech I,Completed,2
+E00271,2026-07-19,North Clinic,MR-01,Knee,MRI Knee without contrast,27,Other,7,56.1,,Tech II,Completed,1
+E00272,2026-09-09,Cancer Center,MR-05,Cardiac,MRI Cardiac without contrast,81,M,14,60.8,False,Tech I,Completed,5
+E00273,2025-07-26,North Clinic,MR-06,Knee,MRI Knee without contrast,28,M,5,31.6,False,Lead,Completed,1
+E00274,2026-03-02,Main Campus,MR-05,Brain,MRI Brain without contrast,44,M,6,33.5,False,Tech II,Completed,4
+E00275,2026-08-27,North Clinic,MR-04,Shoulder,MRI Shoulder with contrast,76,M,7,50.00038374080715,True,Tech III,Completed,5
+E00276,2026-02-18,Childrens,MR-04,Shoulder,MRI Shoulder without contrast,83,F,5,30.9,False,Tech I,Completed,4
+E00277,2026-10-31,Cancer Center,MR-03,Cardiac,MRI Cardiac without contrast,87,M,16,101.7,False,Tech II,Completed,1
+E00278,2025-01-28,North Clinic,MR-05,Knee,MRI Knee without contrast,3,M,7,45.1,False,Tech III,Completed,4
+E00279,2026-02-02,,MR-01,Cardiac,MRI Cardiac with contrast,36,M,10,70.6596278918608,True,Lead,Completed,
+E00280,2025-09-28,Childrens,MR-01,Breast,MRI Breast with contrast,20,M,9,54.905836354709436,True,Tech I,No-show,1
+E00281,2025-02-09,North Clinic,MR-06,Cardiac,MRI Cardiac without contrast,89,Other,12,65.7,False,Lead,Completed,2
+E00282,2026-02-05,Main Campus,MR-06,Spine,MRI Spine with contrast,91,F,15,88.88031972055445,True,Tech II,Completed,4
+E00283,2025-01-15,Cancer Center,MR-04,Brain,MRI Brain without contrast,66,F,15,89.0,False,Tech II,Completed,1
+E00284,2026-11-17,Main Campus,MR-04,Knee,MRI Knee without contrast,75,Other,5,32.5,False,Lead,Completed,4
+E00285,2025-11-22,Main Campus,MR-02,Abdomen,MRI Abdomen without contrast,74,Other,9,64.8,False,Tech III,Completed,5
+E00286,2026-03-14,Cancer Center,MR-01,Cardiac,MRI Cardiac without contrast,49,M,6,32.5,False,Lead,Completed,1
+E00287,2025-10-12,Childrens,MR-05,Abdomen,MRI Abdomen with contrast,55,Other,13,89.63856287258307,True,Tech III,Completed,2
+E00288,2026-09-09,North Clinic,MR-03,Pelvis,MRI Pelvis without contrast,82,M,13,90.8,False,Tech III,Completed,5
+E00289,2025-03-24,Main Campus,MR-02,Brain,MRI Brain without contrast,83,F,6,31.9,False,Tech III,Completed,3
+E00290,2026-09-20,Main Campus,MR-04,Knee,MRI Knee with contrast,28,F,5,45.30185320225097,True,Lead,Completed,1
+E00291,2025-05-03,North Clinic,MR-04,Brain,MRI Brain without contrast,61,M,9,57.8,False,Tech III,Completed,4
+E00292,2025-05-24,Main Campus,MR-05,Cardiac,MRI Cardiac without contrast,23,M,15,72.5,False,Tech III,Completed,3
+E00293,2025-07-22,Childrens,MR-03,Cardiac,MRI Cardiac with contrast,38,Other,10,71.07973576994459,True,Tech I,Completed,2
+E00294,2025-04-14,North Clinic,MR-01,Brain,MRI Brain with contrast,55,F,7,44.781624662369964,True,Tech III,Completed,5
+E00295,2025-07-27,,MR-03,Brain,MRI Brain without contrast,75,Other,11,79.7,False,Tech III,Completed,2
+E00296,2025-10-04,Cancer Center,MR-01,Breast,MRI Breast without contrast,7,M,6,31.3,False,Lead,Completed,4
+E00297,2025-06-11,Childrens,MR-02,Pelvis,MRI Pelvis without contrast,40,Other,14,62.9,False,Tech I,Completed,1
+E00298,2025-01-06,North Clinic,MR-04,Cardiac,MRI Cardiac without contrast,76,M,14,92.4,False,Lead,No-show,3
+E00299,2025-07-05,North Clinic,MR-01,Brain,MRI Brain with contrast,44,Other,16,130.6779292034426,True,Tech III,Completed,3
+E00300,2025-06-19,Main Campus,MR-06,Cardiac,MRI Cardiac with contrast,21,Other,8,55.315148063742264,True,Tech III,Completed,4
+E00301,2026-11-17,North Clinic,MR-04,Brain,MRI Brain without contrast,1,Other,7,45.5,False,Lead,Completed,3
+E00302,2025-02-08,Childrens,MR-01,Shoulder,MRI Shoulder without contrast,70,F,6,47.3,False,Tech I,Completed,4
+E00303,2026-04-30,Childrens,MR-06,Cardiac,MRI Cardiac with contrast,4,Other,7,63.28772589623035,True,Tech I,Cancelled,1
+E00304,2026-01-11,Childrens,MR-02,Spine,MRI Spine with contrast,1,F,11,67.98423890195832,True,Lead,Completed,3
+E00305,2025-06-06,Cancer Center,MR-05,Knee,MRI Knee without contrast,41,Other,6,39.6,False,Lead,Completed,
+E00306,2025-08-16,Childrens,MR-04,Shoulder,MRI Shoulder without contrast,86,Other,5,31.4,False,Tech III,Completed,5
+E00307,2026-07-10,North Clinic,MR-01,Spine,MRI Spine without contrast,33,M,13,86.3,False,Tech II,Cancelled,3
+E00308,2025-08-28,Childrens,MR-06,Cardiac,MRI Cardiac without contrast,47,Other,10,53.1,,Tech I,Completed,4
+E00309,2025-12-12,Childrens,MR-03,Pelvis,MRI Pelvis without contrast,63,F,12,88.2,False,Tech III,Completed,2
+E00310,2025-03-04,North Clinic,MR-01,Cardiac,MRI Cardiac without contrast,55,M,8,46.4,False,Tech III,Completed,2
+E00311,2025-07-10,Childrens,MR-03,Spine,MRI Spine with contrast,43,F,10,68.95274560066866,True,Tech II,Completed,1
+E00312,2025-09-04,North Clinic,MR-01,Brain,MRI Brain without contrast,5,Other,15,87.3,False,Tech I,Completed,5
+E00313,2026-02-14,Main Campus,MR-04,Cardiac,MRI Cardiac with contrast,82,F,9,72.1514932634839,True,Tech III,Completed,4
+E00314,2025-06-29,Cancer Center,MR-01,Cardiac,MRI Cardiac without contrast,34,Other,13,67.6,False,Tech I,Completed,4
+E00315,2026-06-04,North Clinic,MR-02,Cardiac,MRI Cardiac without contrast,13,Other,6,31.9,False,Tech I,Completed,3
+E00316,2025-10-08,Childrens,MR-01,Abdomen,MRI Abdomen without contrast,47,Other,9,43.0,False,Tech III,Completed,1
+E00317,2026-11-10,childrens,MR-02,Pelvis,MRI Pelvis without contrast,23,Other,7,38.3,False,Tech III,Cancelled,5
+E00318,2025-07-22,Main Campus,MR-03,Brain,MRI Brain with contrast,83,Other,9,76.11487966445821,True,Tech II,Completed,1
+E00319,2025-07-25,Main Campus,MR-02,Pelvis,MRI Pelvis without contrast,86,M,14,59.4,False,Tech III,Completed,5
+E00320,2025-04-20,North Clinic,MR-05,Knee,MRI Knee without contrast,19,M,6,38.3,False,Tech I,Completed,5
+E00321,2026-10-12,North Clinic,MR-01,Brain,MRI Brain with contrast,3,Other,9,68.5847987393975,True,Tech I,Completed,1
+E00322,2025-10-15,North Clinic,MR-02,Abdomen,MRI Abdomen without contrast,40,F,10,76.4,False,Lead,Completed,1
+E00323,2025-10-05,North Clinic,MR-04,Knee,MRI Knee without contrast,6,F,7,42.3,False,Lead,Completed,5
+E00324,2026-05-24,Childrens,MR-04,Cardiac,MRI Cardiac without contrast,24,M,14,78.2,False,Tech II,Completed,4
+E00325,2026-08-16,Main Campus,MR-03,Shoulder,MRI Shoulder without contrast,33,F,4,23.4,False,Tech II,Cancelled,3
+E00326,2026-03-24,Cancer Center,MR-02,Knee,MRI Knee without contrast,41,F,4,33.5,False,Lead,Completed,1
+E00327,2025-04-12,North Clinic,MR-01,Abdomen,MRI Abdomen with contrast,83,Other,8,66.71251697503364,True,Lead,Completed,
+E00328,2025-03-08,Childrens,MR-05,Abdomen,MRI Abdomen without contrast,13,F,15,68.9,False,Tech I,Completed,2
+E00329,2026-04-18,,MR-01,Shoulder,MRI Shoulder with contrast,29,F,6,42.19356809723304,True,Tech I,Completed,2
+E00330,2026-02-06,Cancer Center,MR-05,Cardiac,MRI Cardiac without contrast,57,Other,9,39.9,False,Lead,Completed,4
+E00331,2025-09-08,North Clinic,MR-03,Knee,MRI Knee without contrast,56,F,7,32.1,,Lead,Completed,5
+E00332,2025-07-29,Cancer Center,MR-01,Knee,MRI Knee without contrast,49,M,7,54.0,False,Tech II,Completed,4
+E00333,2025-03-11,North Clinic,MR-03,Spine,MRI Spine with contrast,91,F,16,71.05306327236575,True,Lead,Completed,3
+E00334,2025-07-24,Main Campus,MR-03,Spine,MRI Spine without contrast,15,Other,10,57.1,False,Lead,Completed,4
+E00335,2025-09-01,North Clinic,MR-04,Shoulder,MRI Shoulder with contrast,85,M,7,57.326470303780866,True,Lead,Cancelled,1
+E00336,2025-04-01,Cancer Center,MR-01,Spine,MRI Spine with contrast,12,Other,7,56.87839548135796,True,Tech I,Completed,
+E00337,2025-04-10,Childrens,MR-01,Abdomen,MRI Abdomen without contrast,13,M,12,66.1,False,Tech II,Completed,4
+E00338,2026-07-18,Childrens,MR-04,Abdomen,MRI Abdomen without contrast,44,F,10,46.2,False,Tech III,Completed,5
+E00339,2025-09-04,Childrens,MR-05,Abdomen,MRI Abdomen without contrast,27,F,11,56.3,False,Tech II,Completed,4
+E00340,2025-04-09,Cancer Center,MR-05,Brain,MRI Brain with contrast,88,M,8,62.7955304826782,True,Tech II,Completed,1
+E00341,2026-06-12,Childrens,MR-03,Breast,MRI Breast without contrast,72,M,9,50.5,False,Tech I,Completed,4
+E00342,2025-12-07,Childrens,MR-02,Spine,MRI Spine without contrast,70,Other,8,60.6,False,Tech I,Completed,3
+E00343,2025-10-23,North Clinic,MR-04,Shoulder,MRI Shoulder without contrast,29,M,4,25.5,False,Lead,Completed,3
+E00344,2026-04-19,Childrens,MR-04,Breast,MRI Breast without contrast,37,F,7,52.4,False,Tech III,Completed,5
+E00345,2025-06-08,Cancer Center,MR-02,Brain,MRI Brain without contrast,12,Other,7,50.4,False,Tech III,Completed,4
+E00346,2025-09-18,Childrens,MR-05,Breast,MRI Breast without contrast,58,M,10,59.0,False,Tech III,Completed,3
+E00347,2026-11-15,North Clinic,MR-01,Knee,MRI Knee without contrast,81,F,5,38.8,False,Tech I,Completed,3
+E00348,2025-02-21,Main Campus,MR-04,Cardiac,MRI Cardiac with contrast,51,F,13,69.53260230213846,True,Tech I,Completed,2
+E00349,2026-03-10,Main Campus,MR-01,Brain,MRI Brain without contrast,75,M,12,53.8,False,Tech I,Completed,4
+E00350,2025-04-15,Main Campus,MR-01,Abdomen,MRI Abdomen without contrast,77,M,7,43.2,False,Tech III,Completed,4
+E00351,2026-08-14,Cancer Center,MR-05,Breast,MRI Breast without contrast,7,M,10,60.1,False,Tech II,Completed,1
+E00352,2026-08-18,Cancer Center,MR-05,Breast,MRI Breast without contrast,6,Other,15,100.4,False,Tech I,Completed,5
+E00353,2026-01-26,North Clinic,MR-05,Pelvis,MRI Pelvis without contrast,76,F,6,41.7,False,Tech I,Completed,5
+E00354,2025-10-23,Cancer Center,MR-01,Cardiac,MRI Cardiac without contrast,16,F,12,84.7,False,Tech I,Completed,1
+E00355,2025-05-05,Childrens,MR-01,Spine,MRI Spine without contrast,28,F,7,31.4,False,Tech II,Completed,4
+E00356,2025-12-02,Cancer Center,MR-06,Brain,MRI Brain without contrast,51,Other,10,45.6,False,Lead,Completed,2
+E00357,2026-11-21,North Clinic,MR-03,Abdomen,MRI Abdomen without contrast,42,F,8,40.4,False,Lead,Completed,2
+E00358,2025-01-07,North Clinic,MR-06,Knee,MRI Knee without contrast,7,M,4,28.9,False,Tech I,Completed,4
+E00359,2025-05-11,Childrens,MR-06,Breast,MRI Breast without contrast,16,F,9,55.3,False,Lead,Completed,1
+E00360,2026-08-04,Main Campus,MR-01,Shoulder,MRI Shoulder without contrast,30,Other,7,39.0,False,Tech II,Completed,4
+E00361,2026-10-14,Childrens,MR-03,Breast,MRI Breast with contrast,53,Other,6,53.094379613122015,True,Tech III,Completed,1
+E00362,2026-05-28,North Clinic,MR-03,Cardiac,MRI Cardiac without contrast,69,M,15,85.5,False,Tech II,Completed,4
+E00363,2025-08-15,Main Campus,MR-06,Brain,MRI Brain without contrast,59,Other,12,79.5,False,Lead,Completed,2
+E00364,2026-10-10,Cancer Center,MR-03,Shoulder,MRI Shoulder with contrast,33,M,4,46.624543739567116,True,Lead,Cancelled,5
+E00365,2025-03-22,North Clinic,MR-05,Cardiac,MRI Cardiac with contrast,53,Other,13,82.13689493337354,True,Tech I,Completed,2
+E00366,2025-11-29,Childrens,MR-03,Shoulder,MRI Shoulder without contrast,5,Other,7,34.5,False,Tech III,Completed,2
+E00367,2025-05-18,Cancer Center,MR-03,Cardiac,MRI Cardiac without contrast,47,Other,10,44.1,False,Tech II,Completed,4
+E00368,2026-03-18,,MR-06,Spine,MRI Spine without contrast,29,M,12,59.1,False,Tech III,Completed,3
+E00369,2026-10-08,Main Campus,MR-06,Cardiac,MRI Cardiac without contrast,71,Other,12,52.9,False,Lead,Completed,3
+E00370,2025-05-21,Childrens,MR-02,Cardiac,MRI Cardiac without contrast,37,Other,9,49.6,False,Tech II,Cancelled,4
+E00371,2025-05-31,Childrens,MR-02,Shoulder,MRI Shoulder without contrast,13,M,7,35.8,False,Lead,Completed,3
+E00372,2025-01-14,Childrens,MR-04,Cardiac,MRI Cardiac without contrast,34,M,10,69.0,,Tech III,Completed,2
+E00373,2026-03-14,Childrens,MR-03,Brain,MRI Brain without contrast,68,Other,10,43.9,False,Tech I,Completed,5
+E00374,2025-09-22,Childrens,MR-02,Breast,MRI Breast without contrast,5,F,10,60.0,False,Tech II,Completed,1
+E00375,2025-07-12,North Clinic,MR-03,Cardiac,MRI Cardiac without contrast,16,M,13,63.5,False,Tech II,Completed,
+E00376,2025-03-22,North Clinic,MR-03,Spine,MRI Spine without contrast,3,M,8,55.4,False,Tech II,Completed,3
+E00377,2025-07-15,Main Campus,MR-01,Spine,MRI Spine without contrast,70,F,13,87.8,False,Lead,Completed,3
+E00378,2025-12-19,Cancer Center,MR-01,Cardiac,MRI Cardiac with contrast,86,F,11,63.75217080023529,True,Tech I,Completed,4
+E00379,2026-08-03,Childrens,MR-02,Knee,MRI Knee with contrast,27,F,7,58.347118780994926,True,Tech III,Completed,1
+E00380,2025-02-13,Main Campus,MR-02,Cardiac,MRI Cardiac without contrast,66,M,6,38.2,False,Tech II,Completed,2
+E00381,2026-06-09,Main Campus,MR-03,Breast,MRI Breast with contrast,30,M,7,50.5748052778804,True,Tech I,Completed,5
+E00382,2026-10-11,North Clinic,MR-04,Knee,MRI Knee with contrast,22,F,7,60.57498961356813,True,Tech II,Completed,5
+E00383,2026-06-13,Childrens,MR-06,Spine,MRI Spine without contrast,35,Other,13,56.4,,Lead,Completed,2
+E00384,2025-09-25,Childrens,MR-06,Brain,MRI Brain with contrast,15,M,12,80.50158338554084,True,Tech II,Completed,5
+E00385,2026-04-22,Main Campus,MR-06,Spine,MRI Spine without contrast,31,M,9,52.3,False,Lead,Completed,1
+E00386,2026-04-16,Main Campus,MR-06,Breast,MRI Breast with contrast,57,Other,8,76.07967558245562,True,Tech II,Completed,1
+E00387,2025-08-11,Main Campus,MR-02,Brain,MRI Brain without contrast,67,M,9,54.9,False,Tech I,Completed,3
+E00388,2025-07-30,Main Campus,MR-05,Brain,MRI Brain with contrast,35,M,12,97.2022907065286,True,Tech III,Completed,3
+E00389,2025-12-07,North Clinic,MR-04,Knee,MRI Knee without contrast,20,M,7,36.6,False,Lead,Completed,3
+E00390,2026-04-17,North Clinic,MR-03,Abdomen,MRI Abdomen with contrast,88,Other,14,85.10970690187429,True,Lead,Completed,5
+E00391,2025-10-26,Cancer Center,MR-01,Spine,MRI Spine without contrast,90,Other,7,38.3,False,Tech I,Completed,3
+E00392,2026-07-12,Cancer Center,MR-03,Brain,MRI Brain with contrast,33,F,15,86.42051842727844,True,Tech III,Completed,3
+E00393,2025-03-30,Childrens,MR-05,Abdomen,MRI Abdomen without contrast,24,Other,9,70.5,False,Tech III,Completed,1
+E00394,2026-01-12,Main Campus,MR-04,Knee,MRI Knee without contrast,75,M,6,34.1,False,Tech III,Completed,4
+E00395,2025-04-22,North Clinic,MR-02,Brain,MRI Brain without contrast,70,Other,8,30.8,False,Tech II,Completed,2
+E00396,2025-03-31,Childrens,MR-01,Cardiac,MRI Cardiac with contrast,69,Other,12,61.95519970591485,True,Tech I,Completed,5
+E00397,2025-04-11,,MR-03,Abdomen,MRI Abdomen without contrast,8,F,8,57.4,False,Tech III,Cancelled,4
+E00398,2025-12-14,Cancer Center,MR-01,Spine,MRI Spine without contrast,46,Other,11,72.4,False,Lead,Completed,5
+E00399,2025-11-09,North Clinic,MR-01,Pelvis,MRI Pelvis without contrast,68,M,14,82.2,False,Tech II,Completed,2
+E00400,2025-01-11,Main Campus,MR-02,Spine,MRI Spine with contrast,21,Other,9,51.92513562754494,True,Lead,Completed,2
+E00401,2026-03-23,Cancer Center,MR-06,Abdomen,MRI Abdomen with contrast,68,M,9,72.61826795515222,True,Tech I,Cancelled,5
+E00402,2026-10-27,Cancer Center,MR-04,Cardiac,MRI Cardiac without contrast,42,F,14,59.0,False,Lead,Completed,1
+E00403,2026-07-07,Cancer Center,MR-01,Spine,MRI Spine without contrast,66,M,14,95.5,False,Lead,Completed,2
+E00404,2026-06-25,Cancer Center,MR-06,Shoulder,MRI Shoulder without contrast,74,Other,5,27.1,False,Tech II,Completed,5
+E00405,2025-01-29,Childrens,MR-03,Cardiac,MRI Cardiac without contrast,79,Other,10,51.2,False,Tech I,Completed,4
+E00406,2025-11-09,Childrens,MR-01,Pelvis,MRI Pelvis without contrast,60,Other,12,69.1,False,Tech III,Completed,1
+E00407,2026-07-01,Childrens,MR-05,Spine,MRI Spine with contrast,91,M,9,86.96947545195204,True,Tech III,No-show,5
+E00408,2026-07-20,Childrens,MR-01,Brain,MRI Brain without contrast,69,Other,6,45.6,False,Tech I,Completed,4
+E00409,2025-10-09,North Clinic,MR-06,Spine,MRI Spine without contrast,33,M,13,68.5,False,Tech II,Completed,3
+E00410,,Cancer Center,MR-01,Brain,MRI Brain without contrast,92,Other,15,61.5,False,Tech III,Completed,2
+E00411,2025-09-05,Main Campus,MR-06,Knee,MRI Knee without contrast,30,F,4,28.3,False,Tech I,Completed,4
+E00412,2026-01-25,Cancer Center,MR-01,Spine,MRI Spine without contrast,58,Other,11,86.1,False,Tech I,Completed,2
+E00413,2025-05-21,Cancer Center,MR-03,Shoulder,MRI Shoulder without contrast,71,F,6,42.3,False,Tech II,Completed,4
+E00414,2026-07-06,Cancer Center,MR-03,Pelvis,MRI Pelvis with contrast,9,F,16,116.45741621333039,True,Lead,Completed,2
+E00415,2026-06-23,Main Campus,MR-04,Cardiac,MRI Cardiac without contrast,42,F,16,85.4,False,Tech II,Completed,2
+E00416,2026-09-17,Main Campus,MR-05,Abdomen,MRI Abdomen with contrast,54,Other,6,66.64238606707336,True,Tech I,Completed,1
+E00417,2026-06-29,Cancer Center,MR-01,Cardiac,MRI Cardiac with contrast,10,M,6,48.44227092494478,True,Tech I,Completed,3
+E00418,2026-06-29,Main Campus,MR-02,Breast,MRI Breast without contrast,16,Other,13,89.8,False,Tech I,Cancelled,5
+E00419,2025-08-20,Main Campus,MR-03,Breast,MRI Breast without contrast,56,Other,15,91.3,False,Lead,Completed,3
+E00420,2025-11-13,Cancer Center,MR-02,Abdomen,MRI Abdomen without contrast,53,Other,9,47.0,False,Tech I,Completed,
+E00421,2025-07-30,Main Campus,MR-05,Spine,MRI Spine without contrast,30,Other,7,45.6,False,Lead,Completed,
+E00422,2026-04-23,North Clinic,MR-04,Abdomen,MRI Abdomen without contrast,39,Other,16,110.1,False,Tech III,Completed,
+E00423,2026-10-18,Main Campus,MR-05,Brain,MRI Brain without contrast,34,M,14,89.8,False,Tech II,Completed,1
+E00424,2025-05-31,Cancer Center,MR-04,Brain,MRI Brain without contrast,85,F,16,71.8,False,Tech I,Completed,
+E00425,2025-11-24,Cancer Center,MR-05,Cardiac,MRI Cardiac without contrast,49,Other,13,88.3,False,Tech I,Completed,5
+E00426,2026-02-19,Cancer Center,MR-01,Abdomen,MRI Abdomen with contrast,55,Other,7,43.50305786457495,True,Tech II,Completed,4
+E00427,2025-07-31,North Clinic,MR-06,Knee,MRI Knee without contrast,41,Other,5,36.3,False,Tech II,Completed,2
+E00428,2026-08-27,Main Campus,MR-05,Brain,MRI Brain with contrast,55,Other,7,64.04864000382773,True,Tech II,No-show,3
+E00429,2026-04-26,Cancer Center,MR-06,Brain,MRI Brain without contrast,35,Other,9,44.4,False,Lead,Cancelled,1
+E00430,2026-04-27,Cancer Center,MR-01,Abdomen,MRI Abdomen without contrast,10,F,13,78.5,False,Tech III,Completed,3
+E00431,2025-12-27,Main Campus,MR-01,Abdomen,MRI Abdomen without contrast,20,F,12,72.8,False,Tech III,Completed,3
+E00432,2025-08-30,Main Campus,MR-05,Breast,MRI Breast without contrast,73,F,8,60.9,False,Tech III,Completed,1
+E00433,2025-08-16,North Clinic,MR-01,Breast,MRI Breast without contrast,27,M,10,53.6,False,Tech I,Completed,2
+E00434,2026-05-05,Cancer Center,MR-02,Abdomen,MRI Abdomen without contrast,90,F,7,46.5,False,Tech II,Completed,2
+E00435,2025-04-19,North Clinic,MR-06,Cardiac,MRI Cardiac with contrast,22,F,6,44.81831367362684,True,Lead,Completed,5
+E00436,2025-03-12,Main Campus,MR-06,Cardiac,MRI Cardiac with contrast,15,F,9,71.48953466156973,True,Tech II,Completed,3
+E00437,2025-01-13,North Clinic,MR-04,Knee,MRI Knee with contrast,21,F,7,47.41528308883615,True,Tech I,Completed,4
+E00438,2026-06-13,Childrens,MR-04,Shoulder,MRI Shoulder with contrast,42,F,4,50.04855439752092,True,Tech I,Completed,5
+E00439,2025-05-08,Main Campus,MR-04,Breast,MRI Breast with contrast,16,F,6,46.560642776522826,True,Tech II,Completed,4
+E00440,2025-04-25,North Clinic,MR-05,Knee,MRI Knee without contrast,1,F,4,31.2,False,Lead,No-show,3
+E00441,2026-07-14,Childrens,MR-02,Brain,MRI Brain with contrast,9,Other,9,54.40473673543621,True,Tech I,Completed,4
+E00442,2026-08-20,North Clinic,MR-03,Breast,MRI Breast without contrast,69,Other,12,90.2,False,Lead,Completed,2
+E00443,2025-09-03,North Clinic,MR-06,Spine,MRI Spine without contrast,48,F,10,40.9,False,Tech I,Completed,3
+E00444,2026-04-17,Cancer Center,MR-01,Abdomen,MRI Abdomen without contrast,39,Other,13,60.3,False,Lead,Completed,1
+E00445,2025-01-03,Main Campus,MR-05,Breast,MRI Breast without contrast,61,M,14,66.8,False,Tech II,Completed,2
+E00446,2025-01-19,Main Campus,MR-01,Breast,MRI Breast with contrast,70,F,12,86.40411272371588,True,Tech I,Completed,1
+E00447,2025-03-07,,MR-05,Cardiac,MRI Cardiac without contrast,74,M,12,58.3,False,Tech III,Completed,5
+E00448,2026-08-19,North Clinic,MR-06,Cardiac,MRI Cardiac without contrast,23,Other,16,105.9,False,Tech II,Completed,3
+E00449,2025-06-14,Cancer Center,MR-03,Pelvis,MRI Pelvis with contrast,62,F,10,75.95565064837507,True,Tech III,Completed,4
+E00450,2026-06-19,Cancer Center,MR-03,Spine,MRI Spine with contrast,38,F,8,69.38065520818334,True,Lead,Completed,1
+E00451,2026-11-01,Childrens,MR-01,Knee,MRI Knee without contrast,84,F,4,29.6,False,Tech III,Completed,4
+E00452,2026-04-06,Childrens,MR-05,Shoulder,MRI Shoulder with contrast,8,M,7,55.73707219627458,True,Tech II,Completed,
+E00453,2025-04-12,Childrens,MR-04,Brain,MRI Brain without contrast,32,M,15,108.5,False,Tech I,Cancelled,1
+E00454,2025-01-09,Childrens,MR-01,Shoulder,MRI Shoulder with contrast,64,F,5,44.48503471089305,True,Tech III,Completed,5
+E00455,2026-06-15,Main Campus,MR-03,Cardiac,MRI Cardiac without contrast,92,F,6,32.5,False,Tech II,Completed,3
+E00456,2025-03-21,Main Campus,MR-01,Spine,MRI Spine without contrast,69,F,9,50.2,False,Lead,Completed,2
+E00457,2026-06-27,Cancer Center,MR-02,Cardiac,MRI Cardiac without contrast,91,F,14,67.0,False,Tech II,Completed,4
+E00458,2025-05-16,Childrens,MR-03,Breast,MRI Breast with contrast,87,M,13,81.32375897776512,True,Tech III,Completed,3
+E00459,2025-08-18,Cancer Center,MR-04,Shoulder,MRI Shoulder without contrast,54,F,4,26.2,False,Lead,Completed,5
+E00460,2026-04-20,North Clinic,MR-01,Pelvis,MRI Pelvis with contrast,87,M,8,71.53823090106638,True,Lead,Cancelled,5
+E00461,2026-01-18,Main Campus,MR-02,Spine,MRI Spine without contrast,9,Other,13,92.9,False,Tech II,Completed,5
+E00462,2026-09-27,Childrens,MR-05,Cardiac,MRI Cardiac without contrast,64,M,12,44.5,False,Tech III,Completed,2
+E00463,2025-11-30,North Clinic,MR-06,Abdomen,MRI Abdomen without contrast,27,M,16,77.8,False,Tech III,Completed,
+E00464,2025-11-24,Cancer Center,MR-06,Brain,MRI Brain with contrast,65,Other,16,85.1053021511649,True,Tech III,Completed,4
+E00465,2025-02-04,Main Campus,MR-04,Abdomen,MRI Abdomen without contrast,3,F,16,106.7,False,Tech I,Completed,2
+E00466,2025-03-26,Main Campus,MR-04,Breast,MRI Breast without contrast,29,F,6,38.4,False,Tech II,Completed,4
+E00467,2026-08-24,Main Campus,MR-01,Cardiac,MRI Cardiac without contrast,16,F,12,85.8,False,Tech I,Completed,5
+E00468,2025-08-10,Cancer Center,MR-01,Cardiac,MRI Cardiac without contrast,68,F,15,79.7,False,Tech II,Completed,
+E00469,2026-07-07,Childrens,MR-01,Knee,MRI Knee without contrast,89,M,7,46.5,False,Tech I,Completed,2
+E00470,2025-07-26,North Clinic,MR-05,Cardiac,MRI Cardiac without contrast,31,M,7,46.0,False,Lead,Completed,4
+E00471,2026-05-21,Cancer Center,MR-05,Brain,MRI Brain without contrast,37,F,9,64.7,False,Tech I,Completed,2
+E00472,2026-11-12,Childrens,MR-01,Shoulder,MRI Shoulder without contrast,15,Other,4,24.6,False,Tech I,Completed,4
+E00473,2025-06-04,North Clinic,MR-04,Cardiac,MRI Cardiac without contrast,66,Other,15,68.0,False,Tech I,No-show,
+E00474,2025-06-14,North Clinic,MR-06,Abdomen,MRI Abdomen with contrast,47,Other,12,69.4834991087792,True,Tech II,Completed,
+E00475,2026-06-02,Main Campus,MR-05,Spine,MRI Spine with contrast,10,F,6,40.77021208828914,True,Tech I,Completed,3
+E00476,2026-08-10,Main Campus,MR-05,Knee,MRI Knee with contrast,46,Other,6,42.94008370444914,True,Lead,Completed,3
+E00477,2026-05-04,Childrens,MR-05,Abdomen,MRI Abdomen with contrast,20,M,10,81.49346006153688,True,Tech III,Completed,5
+E00478,2026-10-09,Childrens,MR-03,Shoulder,MRI Shoulder with contrast,66,Other,7,68.70163654712394,True,Tech I,Completed,5
+E00479,2025-09-19,Cancer Center,MR-03,Cardiac,MRI Cardiac without contrast,74,F,10,46.4,False,Lead,Completed,5
+E00480,2025-03-21,North Clinic,MR-04,Cardiac,MRI Cardiac without contrast,38,M,14,61.8,False,Lead,Completed,5
+E00481,2026-03-22,Cancer Center,MR-03,Spine,MRI Spine without contrast,88,F,13,84.4,False,Tech I,Cancelled,4
+E00482,2026-06-24,North Clinic,MR-06,Abdomen,MRI Abdomen without contrast,44,F,7,49.2,False,Tech III,Cancelled,1
+E00483,2025-02-15,,MR-03,Cardiac,MRI Cardiac without contrast,41,Other,8,39.6,False,Tech I,Completed,2
+E00484,2026-10-30,Childrens,MR-06,Breast,MRI Breast without contrast,76,Other,15,73.7,False,Tech I,Completed,1
+E00485,2026-02-11,Cancer Center,MR-04,Pelvis,MRI Pelvis without contrast,37,M,11,66.3,False,Tech II,Completed,2
+E00486,2026-07-03,,MR-02,Spine,MRI Spine without contrast,28,Other,6,44.1,False,Tech III,Completed,3
+E00487,2026-09-02,Main Campus,MR-06,Knee,MRI Knee without contrast,79,M,6,44.2,False,Lead,Completed,
+E00488,2025-05-30,Main Campus,MR-04,Cardiac,MRI Cardiac with contrast,28,M,11,70.8414635764735,True,Tech II,Completed,3
+E00489,2025-08-07,Childrens,MR-06,Pelvis,MRI Pelvis without contrast,20,F,14,64.0,False,Tech I,Completed,4
+E00490,2025-11-18,Cancer Center,MR-02,Cardiac,MRI Cardiac without contrast,40,M,14,49.6,False,Tech III,Completed,2
+E00491,2026-09-07,Childrens,MR-04,Abdomen,MRI Abdomen without contrast,51,Other,12,65.8,False,Tech II,Completed,3
+E00492,2026-02-25,Cancer Center,MR-01,Knee,MRI Knee with contrast,27,Other,5,47.65283765466326,True,Tech III,Completed,3
+E00493,2025-10-18,Main Campus,MR-02,Shoulder,MRI Shoulder without contrast,21,F,5,27.1,False,Tech I,Completed,2
+E00494,2025-05-24,North Clinic,MR-01,Spine,MRI Spine with contrast,70,M,8,47.47579230112874,True,Tech III,No-show,5
+E00495,2025-04-28,North Clinic,MR-02,Brain,MRI Brain with contrast,69,Other,14,104.9378137595959,True,Tech I,Completed,1
+E00496,2026-03-04,Childrens,MR-01,Abdomen,MRI Abdomen with contrast,25,Other,16,89.33762605476637,True,Tech II,Completed,5
+E00497,2026-06-13,North Clinic,MR-02,Breast,MRI Breast with contrast,91,Other,10,81.18714897158974,True,Tech I,Completed,1
+E00498,2026-08-09,North Clinic,MR-06,Spine,MRI Spine with contrast,86,Other,8,63.03236760690591,True,Lead,No-show,2
+E00499,2026-03-05,Childrens,MR-05,Abdomen,MRI Abdomen without contrast,76,F,7,34.4,False,Tech III,Completed,1
+E00500,2026-01-26,Childrens,MR-01,Shoulder,MRI Shoulder without contrast,17,F,5,27.3,False,Tech III,Completed,1
+E00501,2026-05-06,North Clinic,MR-05,Pelvis,MRI Pelvis without contrast,71,Other,6,36.0,False,Lead,Completed,1
+E00502,2026-03-24,Main Campus,MR-01,Shoulder,MRI Shoulder without contrast,54,F,6,45.4,False,Lead,Completed,5
+E00503,2026-08-04,North Clinic,MR-01,Abdomen,MRI Abdomen without contrast,3,F,6,37.1,False,Tech III,Completed,2
+E00504,2025-11-24,North Clinic,MR-05,Spine,MRI Spine without contrast,88,M,13,85.2,False,Tech III,Completed,1
+E00505,2025-08-28,Cancer Center,MR-04,Abdomen,MRI Abdomen with contrast,47,Other,11,95.00299450955012,True,Lead,Completed,
+E00506,2025-06-01,Childrens,MR-02,Shoulder,MRI Shoulder with contrast,68,Other,6,46.511997478954534,True,Lead,Completed,5
+E00507,2026-01-25,Cancer Center,MR-03,Breast,MRI Breast without contrast,30,Other,6,36.1,False,Tech III,Completed,4
+E00508,2025-12-15,Cancer Center,MR-04,Spine,MRI Spine without contrast,47,M,12,62.4,False,Tech I,Completed,2
+E00509,2026-01-01,Cancer Center,MR-04,Shoulder,MRI Shoulder without contrast,25,M,7,34.4,False,Tech II,Completed,2
+E00510,2025-12-01,Main Campus,MR-01,Abdomen,MRI Abdomen without contrast,62,M,11,59.9,False,Tech I,Completed,5
+E00511,2026-04-04,Cancer Center,MR-04,Shoulder,MRI Shoulder without contrast,77,Other,5,22.8,False,Tech II,Completed,3
+E00512,2025-07-01,Cancer Center,MR-05,Brain,MRI Brain without contrast,77,M,16,109.8,False,Tech III,Completed,1
+E00513,2025-08-16,North Clinic,MR-01,Spine,MRI Spine with contrast,2,Other,11,66.43369167599349,True,Lead,Completed,5
+E00514,2025-08-24,Cancer Center,MR-06,Pelvis,MRI Pelvis without contrast,86,F,15,94.4,False,Tech II,Completed,1
+E00515,2025-05-24,Childrens,MR-04,Abdomen,MRI Abdomen without contrast,85,Other,11,57.9,False,Tech III,Completed,2
+E00516,2025-05-25,Cancer Center,MR-02,Brain,MRI Brain without contrast,30,Other,14,90.5,False,Lead,Completed,1
+E00517,2026-10-19,Childrens,MR-01,Cardiac,MRI Cardiac without contrast,20,F,7,40.9,False,Lead,Cancelled,2
+E00518,2026-09-13,Main Campus,MR-01,Breast,MRI Breast with contrast,48,F,9,71.99221850987463,True,Lead,Completed,3
+E00519,2025-04-07,North Clinic,MR-06,Abdomen,MRI Abdomen without contrast,74,F,12,64.6,False,Tech II,Completed,4
+E00520,2025-10-05,North Clinic,MR-03,Cardiac,MRI Cardiac without contrast,80,Other,7,35.3,False,Lead,Completed,3

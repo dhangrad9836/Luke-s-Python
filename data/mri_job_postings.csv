@@ -1,0 +1,421 @@
+job_id,job_title,job_location,job_state,salary_year_avg,job_posted_date,job_skills,schedule_type,work_from_home
+J00001,MRI Technologist,"Austin, PA",FL,62000,2026-01-09,Siemens|Epic|Quality Assurance|Pediatric MRI,Full-time,False
+J00002,Senior MRI Technologist,"Phoenix, CA",NC,98000,2025-03-03,Philips|Cerner|Image Post Processing|IV Contrast,Part-time,False
+J00003,MRI Technologist PRN,"Chicago, AZ",PA,116000,2025-04-23,Image Post Processing|Pediatric MRI|Anesthesia Support|Breast MRI|Epic,Full-time,False
+J00004,MRI Tech,"Tampa, MI",PA,66000,2025-12-18,3T|Cardiac MRI|Scheduling|ACR Accreditation,PRN,False
+J00005,MRI Technologist - Evenings,"Houston, TX",FL,130000,2026-07-01,MRI Safety|Anesthesia Support|Pediatric MRI|ACR Accreditation|1.5T|PACS,Full-time,False
+J00006,MRI Technologist,"Phoenix, TX",OH,,2026-03-10,Scheduling|ACR Accreditation|1.5T|Breast MRI|Cerner,Full-time,False
+J00007,Senior MRI Technologist,"Dallas, NY",IL,70000,2026-05-07,Quality Assurance|Philips|Image Post Processing|GE|Cardiac MRI|Patient Care,Full-time,False
+J00008,Senior MRI Technologist,"Chicago, MI",WA,,2026-06-27,ACR Accreditation|Philips|Siemens|PACS|Image Post Processing|Patient Care,PRN,False
+J00009,MRI Technologist - Evenings,"Raleigh, OH",IL,142000,2025-07-01,Anesthesia Support|1.5T|MR Spectroscopy|Epic|Image Post Processing,Full-time,False
+J00010,MRI Technologist PRN,"Houston, OH",GA,,2026-10-24,IV Contrast|Cerner|GE|Anesthesia Support|Scheduling,Full-time,False
+J00011,Lead MRI Technologist,"Tampa, TX",IL,143000,2026-03-22,Quality Assurance|Scheduling|Philips|Siemens|ACR Accreditation,Full-time,False
+J00012,MRI Technologist - Evenings,"Houston, CA",FL,,2026-02-18,1.5T|3T|PACS|MRI Safety|Patient Care|IV Contrast|Cerner,Full-time,False
+J00013,Lead MRI Technologist,"Phoenix, PA",MI,118000,2025-03-02,1.5T|Pediatric MRI|Breast MRI|MRI Safety|Philips|Quality Assurance|Python,Part-time,False
+J00014,MRI Technologist PRN,"Raleigh, FL",TX,93000,2025-10-09,GE|Breast MRI|Philips|3T|Image Post Processing|Cerner,Full-time,False
+J00015,MRI Technologist - Evenings,"Houston, TX",FL,144000,2025-03-27,Scheduling|3T|Philips|GE|Pediatric MRI|Epic|1.5T,PRN,False
+J00016,MRI Technologist,"Tampa, PA",MI,,2026-09-08,PACS|Scheduling|1.5T|3T|MR Spectroscopy|GE|Python,Full-time,False
+J00017,MRI Technologist,"Raleigh, CA",PA,110000,2026-03-25,MR Spectroscopy|Epic|Cerner,Full-time,False
+J00018,MRI Technologist,"Phoenix, PA",PA,,2026-03-27,MR Spectroscopy|Anesthesia Support|PACS|Cardiac MRI|Philips,Full-time,False
+J00019,MRI Technologist PRN,"Phoenix, OH",NC,65000,2026-01-30,Philips|Image Post Processing|GE,Full-time,False
+J00020,MRI Tech,"Raleigh, FL",AZ,113000,2026-06-13,Philips|1.5T|Quality Assurance|ACR Accreditation|Siemens|GE|Scheduling,PRN,False
+J00021,MRI Technologist - Evenings,"Chicago, AZ",NY,93000,2026-06-05,Cardiac MRI|3T|IV Contrast|Cerner|Breast MRI,Part-time,False
+J00022,MRI Technologist - Evenings,"Phoenix, CA",GA,91000,2026-07-07,Breast MRI|Epic|1.5T|MRI Safety|Cerner,PRN,False
+J00023,MRI Technologist - Evenings,"Austin, OH",AZ,111000,2026-06-14,Epic|Cerner|1.5T|Philips|3T,Full-time,False
+J00024,MRI Technologist PRN,"Boston, NY",FL,131000,2026-08-14,Siemens|MR Spectroscopy|PACS|Quality Assurance|3T|Epic|Patient Care,Part-time,False
+J00025,Lead MRI Technologist,"Houston, PA",AZ,,2025-05-09,MRI Safety|1.5T|Image Post Processing|Scheduling|Patient Care,PRN,False
+J00026,MRI Technologist PRN,"Chicago, WA",IL,124000,2025-01-25,3T|Pediatric MRI|MR Spectroscopy|Scheduling,PRN,False
+J00027,MRI Technologist PRN,"Tampa, OH",NC,87000,2025-09-18,3T|1.5T|Cerner|Scheduling,Full-time,True
+J00028,MRI Technologist,"Austin, NY",MI,80000,2026-02-25,Scheduling|Anesthesia Support|Breast MRI|Cerner,Part-time,False
+J00029,MRI Tech,"Houston, WA",WA,,2025-09-03,Quality Assurance|Image Post Processing|Epic|PACS|3T,Full-time,False
+J00030,MRI Technologist,"Phoenix, WA",IL,99000,2026-03-21,IV Contrast|Anesthesia Support|Pediatric MRI|ACR Accreditation|Philips|Quality Assurance,PRN,False
+J00031,Lead MRI Technologist,"Phoenix, GA",PA,60000,2026-03-18,Epic|Patient Care|1.5T|PACS,PRN,False
+J00032,MRI Technologist - Evenings,"Phoenix, FL",CA,112000,2026-01-14,Patient Care|IV Contrast|PACS|MRI Safety|Philips|3T,PRN,False
+J00033,MRI Tech,"Raleigh, GA",TX,,2025-01-28,3T|Anesthesia Support|IV Contrast|Siemens|Image Post Processing,Full-time,False
+J00034,Senior MRI Technologist,"Raleigh, IL",TX,,2025-05-23,Epic|Pediatric MRI|Cerner|3T,Full-time,False
+J00035,MRI Tech,"Phoenix, FL",WA,77000,2025-12-21,3T|Epic|Philips|Pediatric MRI|Scheduling,PRN,False
+J00036,MRI Technologist PRN,"Phoenix, OH",OH,79000,2025-09-26,Epic|Cerner|3T,Full-time,False
+J00037,MRI Tech,"Boston, OH",MI,128000,2025-04-17,3T|Epic|Breast MRI|Cardiac MRI,Part-time,False
+J00038,MRI Technologist PRN,"Boston, CA",IL,,2025-09-11,MR Spectroscopy|3T|PACS|Patient Care|Breast MRI|Quality Assurance,Full-time,False
+J00039,Senior MRI Technologist,"Boston, CA",CA,138000,2025-10-26,Siemens|Breast MRI|Philips|Pediatric MRI|Cerner|IV Contrast|1.5T,PRN,False
+J00040,MRI Technologist - Evenings,"Boston, NY",WA,60000,2026-08-03,Breast MRI|3T|Epic|Patient Care|Philips|Quality Assurance|ACR Accreditation,Full-time,False
+J00041,MRI Technologist - Evenings,"Austin, NY",NC,110000,2025-02-27,IV Contrast|Epic|MR Spectroscopy|PACS|Cerner|Cardiac MRI|1.5T,PRN,False
+J00042,Lead MRI Technologist,"Chicago, OH",AZ,103000,2025-10-20,Siemens|Quality Assurance|Cerner|Image Post Processing,Part-time,False
+J00043,Senior MRI Technologist,"Houston, MI",PA,,2026-06-26,IV Contrast|1.5T|MRI Safety,Full-time,False
+J00044,MRI Technologist,"Houston, NC",MI,117000,2025-04-04,Cardiac MRI|Scheduling|GE|Anesthesia Support|3T,PRN,False
+J00045,Senior MRI Technologist,"Boston, IL",AZ,116000,2026-08-11,Quality Assurance|Anesthesia Support|Philips|Cardiac MRI|PACS,Part-time,False
+J00046,Lead MRI Technologist,"Raleigh, OH",TX,126000,2025-05-01,Image Post Processing|Cardiac MRI|Pediatric MRI|Epic|GE,Part-time,False
+J00047,Lead MRI Technologist,"Boston, IL",NY,,2025-07-16,Scheduling|Quality Assurance|Breast MRI|Cerner|Pediatric MRI|Image Post Processing,Part-time,False
+J00048,Senior MRI Technologist,"Houston, WA",AZ,,2026-04-26,Pediatric MRI|Cerner|MRI Safety,Full-time,False
+J00049,Senior MRI Technologist,"Raleigh, WA",NY,,2025-08-20,Epic|Siemens|Patient Care|Quality Assurance|GE|Cardiac MRI,Part-time,False
+J00050,Senior MRI Technologist,"Chicago, PA",IL,130000,2026-03-02,Philips|Scheduling|IV Contrast|Cardiac MRI|MR Spectroscopy|Image Post Processing,PRN,False
+J00051,Senior MRI Technologist,"Tampa, CA",IL,,2025-10-16,GE|3T|Quality Assurance|Cerner|Anesthesia Support|Cardiac MRI,PRN,False
+J00052,MRI Tech,"Dallas, CA",OH,,2025-08-07,Scheduling|Cerner|ACR Accreditation|MRI Safety|Patient Care|3T,Full-time,False
+J00053,MRI Technologist,"Tampa, FL",PA,97000,2026-09-29,GE|Image Post Processing|Philips|Anesthesia Support|1.5T|PACS,PRN,False
+J00054,Senior MRI Technologist,"Boston, IL",MI,,2026-02-25,Quality Assurance|Siemens|1.5T|Philips,Full-time,False
+J00055,Senior MRI Technologist,"Chicago, NC",GA,70000,2025-09-12,GE|Anesthesia Support|IV Contrast|MR Spectroscopy|MRI Safety,PRN,False
+J00056,MRI Technologist - Evenings,"Chicago, PA",MI,,2025-01-26,Siemens|IV Contrast|Pediatric MRI|Scheduling,PRN,False
+J00057,MRI Tech,"Tampa, IL",AZ,121000,2026-09-07,GE|Cardiac MRI|1.5T|Scheduling|Pediatric MRI,Full-time,False
+J00058,MRI Technologist,"Dallas, MI",PA,129000,2026-08-11,Breast MRI|Epic|3T|Cerner|Image Post Processing,Full-time,False
+J00059,Lead MRI Technologist,"Houston, FL",TX,,2025-03-15,Siemens|Epic|Patient Care|Python,Part-time,False
+J00060,MRI Technologist,"Boston, NY",OH,,2026-03-08,Cardiac MRI|MR Spectroscopy|PACS|Scheduling|ACR Accreditation|Epic,PRN,False
+J00061,Senior MRI Technologist,"Houston, TX",FL,108000,2026-05-08,IV Contrast|ACR Accreditation|Cerner,PRN,False
+J00062,Lead MRI Technologist,"Boston, NC",NY,,2025-08-29,Anesthesia Support|Image Post Processing|Cerner,Part-time,False
+J00063,MRI Technologist - Evenings,"Phoenix, IL",GA,72000,2025-11-16,Breast MRI|Cardiac MRI|Patient Care|PACS|MRI Safety,Part-time,False
+J00064,Senior MRI Technologist,"Phoenix, CA",CA,79000,2025-08-10,Scheduling|Cerner|Patient Care|Pediatric MRI|3T|Siemens,Part-time,False
+J00065,MRI Tech,"Austin, NY",GA,,2025-11-15,Scheduling|Epic|1.5T|Patient Care|PACS,Full-time,False
+J00066,MRI Technologist PRN,"Raleigh, OH",NC,109000,2026-10-08,IV Contrast|Pediatric MRI|Patient Care|Philips|GE|Scheduling|Anesthesia Support,Full-time,False
+J00067,MRI Technologist,"Phoenix, AZ",NC,98000,2025-08-22,Anesthesia Support|GE|Siemens|3T|Breast MRI,Full-time,False
+J00068,Senior MRI Technologist,"Tampa, GA",PA,145000,2026-10-19,MR Spectroscopy|Pediatric MRI|Anesthesia Support,Full-time,False
+J00069,MRI Technologist,"Tampa, MI",WA,,2026-06-14,Pediatric MRI|Philips|Breast MRI|Cerner|1.5T|Quality Assurance|Cardiac MRI,PRN,False
+J00070,MRI Technologist,"Raleigh, TX",OH,108000,2025-06-07,MRI Safety|Cardiac MRI|ACR Accreditation|Image Post Processing,Full-time,False
+J00071,MRI Technologist PRN,"Boston, FL",CA,101000,2025-05-05,Pediatric MRI|Epic|Anesthesia Support|PACS|1.5T|Image Post Processing,Full-time,False
+J00072,Senior MRI Technologist,"Phoenix, CA",NC,94000,2025-07-03,IV Contrast|Patient Care|Anesthesia Support|3T|ACR Accreditation|MR Spectroscopy,PRN,False
+J00073,MRI Technologist - Evenings,"Raleigh, NY",MI,,2025-06-06,ACR Accreditation|Pediatric MRI|Image Post Processing|3T|MR Spectroscopy,Full-time,False
+J00074,MRI Technologist - Evenings,"Dallas, AZ",NY,109000,2025-12-03,Epic|Cerner|Scheduling,Part-time,False
+J00075,Lead MRI Technologist,"Boston, GA",NC,117000,2026-05-12,Image Post Processing|3T|1.5T|Quality Assurance,PRN,False
+J00076,MRI Technologist,"Boston, IL",GA,85000,2025-08-20,ACR Accreditation|Breast MRI|Epic|GE|Patient Care|Anesthesia Support,PRN,False
+J00077,MRI Technologist PRN,"Tampa, IL",GA,74000,2026-07-04,GE|MR Spectroscopy|Siemens|Cardiac MRI,Part-time,False
+J00078,Lead MRI Technologist,"Phoenix, AZ",PA,70000,2025-11-07,GE|Philips|Cerner|Epic|ACR Accreditation,Full-time,False
+J00079,MRI Tech,"Tampa, OH",GA,102000,2025-10-07,ACR Accreditation|GE|1.5T,Full-time,False
+J00080,MRI Technologist PRN,"Houston, CA",IL,76000,2026-07-12,Epic|Scheduling|1.5T|MR Spectroscopy|PACS|Image Post Processing|Quality Assurance|Python,Part-time,False
+J00081,MRI Tech,"Boston, TX",PA,86000,2025-02-21,MRI Safety|PACS|GE|Philips|Patient Care|Anesthesia Support|MR Spectroscopy,Part-time,False
+J00082,MRI Technologist - Evenings,"Austin, TX",WA,105000,2026-10-12,PACS|Breast MRI|Image Post Processing|1.5T|Scheduling,Full-time,False
+J00083,Senior MRI Technologist,"Chicago, NY",NC,94000,2026-06-12,GE|Anesthesia Support|Pediatric MRI|Breast MRI,PRN,False
+J00084,MRI Technologist - Evenings,"Boston, IL",WA,131000,2025-05-06,MRI Safety|IV Contrast|ACR Accreditation|Cardiac MRI|Image Post Processing|Scheduling|Anesthesia Support|Python,Part-time,False
+J00085,MRI Technologist - Evenings,"Houston, CA",CA,97000,2025-09-04,Siemens|Scheduling|ACR Accreditation|MR Spectroscopy|PACS|Breast MRI,Full-time,False
+J00086,MRI Technologist PRN,"Chicago, PA",PA,,2026-06-03,Siemens|Pediatric MRI|IV Contrast|MR Spectroscopy|3T|Breast MRI,Full-time,False
+J00087,MRI Technologist PRN,"Dallas, NC",PA,,2025-06-16,Scheduling|Siemens|Image Post Processing|GE,Part-time,False
+J00088,MRI Technologist PRN,"Tampa, FL",NC,139000,2025-08-27,ACR Accreditation|Philips|Anesthesia Support,PRN,False
+J00089,Senior MRI Technologist,"Houston, FL",FL,,2025-05-24,PACS|1.5T|Anesthesia Support,Part-time,False
+J00090,Lead MRI Technologist,"Phoenix, NY",GA,,2026-03-14,Breast MRI|PACS|3T|Anesthesia Support|Scheduling,Full-time,False
+J00091,MRI Technologist PRN,"Houston, CA",MI,,2025-07-09,IV Contrast|Cardiac MRI|Scheduling|Cerner|Anesthesia Support,Full-time,False
+J00092,MRI Technologist,"Tampa, FL",WA,140000,2025-03-18,Image Post Processing|PACS|Patient Care|Epic,Full-time,False
+J00093,MRI Technologist PRN,"Tampa, IL",WA,117000,2026-04-16,Cerner|Patient Care|Pediatric MRI|Breast MRI|Image Post Processing|GE|Philips,Full-time,False
+J00094,MRI Tech,"Boston, MI",FL,,2025-01-17,GE|3T|Patient Care,PRN,False
+J00095,Senior MRI Technologist,"Phoenix, GA",AZ,119000,2025-03-10,MR Spectroscopy|PACS|Quality Assurance,Full-time,False
+J00096,MRI Technologist - Evenings,"Boston, NC",PA,,2026-05-29,Epic|Quality Assurance|1.5T|Scheduling|Breast MRI|Siemens|Pediatric MRI,Full-time,False
+J00097,MRI Tech,"Austin, NY",MI,,2025-05-04,GE|Pediatric MRI|PACS|MRI Safety|Breast MRI|Cardiac MRI,Full-time,False
+J00098,MRI Technologist - Evenings,"Chicago, FL",PA,,2025-05-25,Anesthesia Support|Image Post Processing|GE|MR Spectroscopy|Philips|3T,PRN,False
+J00099,MRI Technologist,"Raleigh, PA",FL,139000,2025-07-13,GE|Siemens|Image Post Processing|1.5T|Cardiac MRI,Full-time,False
+J00100,Lead MRI Technologist,"Austin, TX",NC,139000,2025-05-09,Scheduling|MR Spectroscopy|Epic|MRI Safety|Philips|Cardiac MRI|Anesthesia Support,Full-time,False
+J00101,MRI Tech,"Chicago, OH",FL,,2026-03-28,Pediatric MRI|Siemens|Philips|Image Post Processing|MRI Safety,Full-time,False
+J00102,MRI Technologist - Evenings,"Houston, WA",GA,113000,2025-05-24,1.5T|Pediatric MRI|Cardiac MRI|Philips,Full-time,False
+J00103,MRI Technologist PRN,"Houston, NC",NC,77000,2026-08-04,Anesthesia Support|Image Post Processing|Cardiac MRI,Full-time,False
+J00104,MRI Technologist - Evenings,"Austin, OH",FL,89000,2025-06-15,1.5T|IV Contrast|Breast MRI|Patient Care,Part-time,False
+J00105,Senior MRI Technologist,"Houston, NY",PA,63000,2026-01-11,Cerner|IV Contrast|Scheduling,Full-time,False
+J00106,Senior MRI Technologist,"Houston, NY",NC,,2025-09-21,IV Contrast|MR Spectroscopy|Image Post Processing|PACS|Cardiac MRI|Philips,Part-time,False
+J00107,Senior MRI Technologist,"Austin, CA",MI,142000,2025-01-06,Scheduling|1.5T|ACR Accreditation,PRN,False
+J00108,Senior MRI Technologist,"Chicago, MI",PA,,2025-09-16,Breast MRI|Siemens|Epic|PACS,Full-time,False
+J00109,MRI Technologist,"Chicago, OH",AZ,93000,2026-06-22,Quality Assurance|PACS|Cerner|Scheduling|Epic|Image Post Processing|Siemens,Full-time,False
+J00110,MRI Technologist,"Houston, PA",NY,134000,2026-10-14,3T|IV Contrast|Patient Care|Philips|Siemens|MRI Safety,PRN,False
+J00111,Lead MRI Technologist,"Austin, NY",IL,115000,2025-02-27,IV Contrast|GE|PACS,PRN,False
+J00112,MRI Tech,"Austin, NY",NC,135000,2025-04-18,GE|MR Spectroscopy|Epic|Cardiac MRI|MRI Safety,Full-time,False
+J00113,MRI Technologist - Evenings,"Houston, CA",FL,,2026-08-18,MRI Safety|Quality Assurance|Cardiac MRI|MR Spectroscopy|IV Contrast|Anesthesia Support,Full-time,False
+J00114,Lead MRI Technologist,"Dallas, WA",GA,,2025-03-29,Breast MRI|Image Post Processing|Cerner,Part-time,False
+J00115,MRI Technologist PRN,"Houston, AZ",TX,,2025-07-29,Breast MRI|Cardiac MRI|Image Post Processing|IV Contrast|MRI Safety|Philips,Part-time,False
+J00116,Lead MRI Technologist,"Dallas, IL",TX,68000,2025-08-08,Siemens|MRI Safety|Pediatric MRI,Full-time,False
+J00117,Senior MRI Technologist,"Dallas, PA",GA,122000,2026-04-08,Siemens|Epic|Anesthesia Support|Scheduling,Full-time,False
+J00118,MRI Technologist - Evenings,"Raleigh, WA",IL,90000,2025-11-03,Cerner|Pediatric MRI|Image Post Processing|Quality Assurance|Python,Full-time,False
+J00119,Lead MRI Technologist,"Austin, NY",MI,106000,2026-04-11,1.5T|PACS|Pediatric MRI|Epic|Anesthesia Support,Full-time,False
+J00120,MRI Tech,"Chicago, NY",MI,,2025-09-21,PACS|MRI Safety|Patient Care|3T|Scheduling|Cerner,Part-time,False
+J00121,MRI Tech,"Raleigh, TX",FL,133000,2026-10-09,GE|MRI Safety|Epic|Anesthesia Support,Full-time,False
+J00122,MRI Technologist,"Dallas, TX",NC,109000,2025-12-04,ACR Accreditation|Cardiac MRI|Anesthesia Support|MRI Safety,Full-time,False
+J00123,Senior MRI Technologist,"Tampa, OH",NC,92000,2025-05-21,Quality Assurance|Breast MRI|Anesthesia Support,Part-time,False
+J00124,MRI Technologist,"Houston, MI",PA,79000,2026-07-15,1.5T|PACS|Epic|Scheduling,Full-time,False
+J00125,MRI Technologist,"Tampa, TX",NY,,2026-09-06,1.5T|3T|Cardiac MRI|Epic|ACR Accreditation|Pediatric MRI|Cerner,PRN,False
+J00126,Lead MRI Technologist,"Dallas, PA",GA,75000,2026-10-14,ACR Accreditation|3T|GE|PACS|MRI Safety|Image Post Processing,Full-time,False
+J00127,MRI Tech,"Austin, NY",FL,110000,2025-07-27,Quality Assurance|Breast MRI|Patient Care,Part-time,False
+J00128,MRI Technologist PRN,"Raleigh, AZ",NC,144000,2026-03-26,Cerner|ACR Accreditation|1.5T|Siemens|MR Spectroscopy|Epic,Full-time,False
+J00129,MRI Tech,"Houston, WA",CA,135000,2026-07-22,Quality Assurance|MR Spectroscopy|Breast MRI|PACS|1.5T|ACR Accreditation|Image Post Processing,PRN,False
+J00130,MRI Technologist,"Houston, NC",GA,,2025-05-25,3T|Quality Assurance|Cardiac MRI|1.5T|Scheduling,Full-time,False
+J00131,MRI Technologist,"Dallas, FL",WA,145000,2026-02-01,PACS|Cerner|MR Spectroscopy,Part-time,False
+J00132,MRI Technologist PRN,"Phoenix, NY",NY,127000,2025-05-27,Quality Assurance|Anesthesia Support|Image Post Processing|IV Contrast|Scheduling|GE,PRN,True
+J00133,MRI Technologist - Evenings,"Houston, NY",MI,,2025-04-03,PACS|Anesthesia Support|Patient Care|Cardiac MRI|3T|IV Contrast,Part-time,False
+J00134,MRI Tech,"Boston, IL",GA,,2026-06-19,IV Contrast|Breast MRI|ACR Accreditation|3T|MR Spectroscopy|Cardiac MRI|Python,Full-time,False
+J00135,MRI Technologist - Evenings,"Chicago, NY",OH,132000,2025-10-06,IV Contrast|GE|Scheduling|Patient Care,Full-time,False
+J00136,MRI Tech,"Austin, NY",FL,63000,2026-03-28,Quality Assurance|Breast MRI|Cardiac MRI|GE|IV Contrast,Full-time,True
+J00137,Lead MRI Technologist,"Austin, NY",MI,,2026-07-04,Cardiac MRI|3T|GE|Image Post Processing|Pediatric MRI|Philips,PRN,False
+J00138,Senior MRI Technologist,"Phoenix, PA",WA,119000,2026-07-11,Pediatric MRI|Cardiac MRI|Anesthesia Support|Quality Assurance,Full-time,False
+J00139,MRI Technologist - Evenings,"Boston, OH",IL,106000,2026-05-15,Scheduling|IV Contrast|Anesthesia Support|Quality Assurance,Full-time,False
+J00140,MRI Technologist,"Boston, NC",GA,102000,2025-08-13,Cardiac MRI|IV Contrast|Pediatric MRI|MRI Safety|Cerner|Siemens,Full-time,False
+J00141,MRI Technologist - Evenings,"Austin, OH",OH,,2025-01-09,Quality Assurance|Breast MRI|Anesthesia Support|ACR Accreditation|Scheduling,Full-time,False
+J00142,Lead MRI Technologist,"Austin, MI",OH,62000,2026-08-12,ACR Accreditation|Patient Care|PACS,PRN,False
+J00143,MRI Technologist PRN,"Houston, FL",GA,,2025-02-04,Philips|MR Spectroscopy|MRI Safety|Cardiac MRI|Breast MRI,Part-time,False
+J00144,MRI Tech,"Tampa, OH",TX,127000,2025-12-16,1.5T|ACR Accreditation|Cerner|Epic|Cardiac MRI|Philips,Part-time,False
+J00145,Senior MRI Technologist,"Phoenix, AZ",NC,,2025-12-09,Philips|Quality Assurance|IV Contrast|GE,PRN,False
+J00146,MRI Tech,"Dallas, NY",CA,82000,2025-06-07,MR Spectroscopy|Breast MRI|Siemens|GE,Full-time,False
+J00147,MRI Tech,"Raleigh, FL",PA,66000,2026-07-19,Breast MRI|IV Contrast|Epic,PRN,False
+J00148,MRI Technologist - Evenings,"Austin, FL",MI,,2025-03-15,GE|Epic|Patient Care|ACR Accreditation|Breast MRI,Part-time,False
+J00149,MRI Tech,"Dallas, WA",NY,79000,2026-06-19,Cerner|IV Contrast|MR Spectroscopy|GE|Philips|Epic|Quality Assurance,Part-time,False
+J00150,Senior MRI Technologist,"Phoenix, PA",IL,,2026-04-27,Image Post Processing|3T|IV Contrast,Full-time,False
+J00151,MRI Technologist - Evenings,"Austin, NC",OH,142000,2025-07-19,PACS|Scheduling|Philips|Cerner|Pediatric MRI|Siemens|1.5T,PRN,False
+J00152,MRI Technologist PRN,"Phoenix, WA",NC,110000,2025-07-13,Anesthesia Support|MRI Safety|ACR Accreditation|Cardiac MRI|Breast MRI,PRN,False
+J00153,Senior MRI Technologist,"Phoenix, NC",FL,,2026-04-12,Patient Care|3T|Breast MRI|Image Post Processing|Python,PRN,False
+J00154,MRI Technologist - Evenings,"Tampa, TX",TX,,2026-05-27,Cerner|1.5T|Image Post Processing,Part-time,False
+J00155,Senior MRI Technologist,"Boston, PA",NY,59000,2026-05-25,PACS|Pediatric MRI|Anesthesia Support,Full-time,False
+J00156,MRI Technologist PRN,"Houston, CA",NC,64000,2025-01-16,Cardiac MRI|Patient Care|Siemens|IV Contrast|Quality Assurance|MR Spectroscopy,Full-time,False
+J00157,Lead MRI Technologist,"Houston, NC",FL,132000,2025-11-14,Philips|Scheduling|Breast MRI|Cardiac MRI|Patient Care|Anesthesia Support|Siemens,Full-time,False
+J00158,MRI Technologist - Evenings,"Chicago, GA",IL,137000,2026-08-20,Anesthesia Support|MR Spectroscopy|1.5T,Part-time,False
+J00159,MRI Technologist,"Dallas, GA",MI,103000,2025-04-30,Breast MRI|ACR Accreditation|Scheduling|Philips,Full-time,False
+J00160,MRI Technologist,"Phoenix, NY",AZ,98000,2025-02-05,Cardiac MRI|Image Post Processing|3T|MRI Safety,PRN,False
+J00161,MRI Technologist - Evenings,"Boston, AZ",NY,,2026-01-08,PACS|GE|IV Contrast|Scheduling|MR Spectroscopy,Part-time,False
+J00162,MRI Technologist - Evenings,"Boston, NY",NY,84000,2026-08-17,IV Contrast|Patient Care|Siemens|ACR Accreditation|MR Spectroscopy,Full-time,False
+J00163,MRI Technologist - Evenings,"Austin, NC",OH,67000,2025-01-05,MR Spectroscopy|Cerner|3T|Breast MRI,Full-time,False
+J00164,MRI Technologist,"Phoenix, FL",IL,59000,2026-01-28,3T|Scheduling|Cardiac MRI|Epic|PACS|Anesthesia Support|Siemens,Full-time,False
+J00165,MRI Technologist PRN,"Dallas, MI",TX,102000,2026-08-09,Cerner|Quality Assurance|Siemens|Scheduling|Image Post Processing|Pediatric MRI,PRN,False
+J00166,MRI Technologist - Evenings,"Raleigh, OH",TX,,2026-10-07,3T|Anesthesia Support|Scheduling|Quality Assurance|Epic|Cerner|MR Spectroscopy,Full-time,False
+J00167,MRI Technologist,"Austin, PA",IL,99000,2026-01-28,Image Post Processing|Cardiac MRI|1.5T|Scheduling,PRN,False
+J00168,MRI Technologist,"Chicago, AZ",MI,,2026-02-20,Scheduling|MR Spectroscopy|PACS|3T,Full-time,False
+J00169,Senior MRI Technologist,"Chicago, OH",NC,,2026-08-15,Anesthesia Support|Breast MRI|Philips|3T|Pediatric MRI|Cardiac MRI|Scheduling,Full-time,False
+J00170,MRI Technologist,"Tampa, OH",TX,144000,2026-04-01,Philips|Scheduling|Patient Care,Full-time,True
+J00171,Senior MRI Technologist,"Raleigh, PA",OH,123000,2026-01-29,Philips|Cerner|Anesthesia Support|GE|Image Post Processing|1.5T,PRN,False
+J00172,Senior MRI Technologist,"Houston, FL",MI,68000,2025-11-06,3T|Cerner|Scheduling,Full-time,False
+J00173,MRI Technologist PRN,"Houston, TX",TX,,2026-10-17,IV Contrast|PACS|Pediatric MRI,Full-time,False
+J00174,MRI Technologist PRN,"Boston, FL",OH,63000,2026-10-20,Patient Care|1.5T|MR Spectroscopy|MRI Safety|Epic|Python,PRN,False
+J00175,MRI Technologist PRN,"Houston, TX",CA,,2025-04-04,Cerner|1.5T|Quality Assurance|MRI Safety,Full-time,False
+J00176,MRI Technologist PRN,"Chicago, CA",AZ,59000,2026-03-04,PACS|ACR Accreditation|Cerner|Anesthesia Support,PRN,False
+J00177,Senior MRI Technologist,"Tampa, NC",OH,93000,2025-04-29,MRI Safety|Patient Care|1.5T|Pediatric MRI|IV Contrast|Epic|Philips,Full-time,False
+J00178,MRI Tech,"Raleigh, NC",GA,112000,2026-09-19,Siemens|MR Spectroscopy|Breast MRI|PACS|3T|1.5T,Full-time,False
+J00179,MRI Technologist - Evenings,"Raleigh, GA",OH,74000,2025-02-22,3T|1.5T|Philips|Quality Assurance|Epic|Cardiac MRI|ACR Accreditation,Part-time,False
+J00180,MRI Technologist PRN,"Dallas, MI",NY,142000,2026-01-08,IV Contrast|Philips|Quality Assurance|Cerner,Full-time,False
+J00181,Lead MRI Technologist,"Dallas, CA",GA,91000,2026-07-10,Siemens|Scheduling|PACS|Image Post Processing|Cardiac MRI,Part-time,False
+J00182,MRI Tech,"Chicago, NY",CA,75000,2026-03-21,Patient Care|Scheduling|PACS|Breast MRI,Full-time,False
+J00183,Lead MRI Technologist,"Phoenix, WA",NY,117000,2025-01-09,Quality Assurance|Cerner|Epic,Full-time,False
+J00184,MRI Technologist,"Chicago, PA",TX,61000,2025-11-03,PACS|Image Post Processing|Pediatric MRI|Quality Assurance|MR Spectroscopy,Full-time,False
+J00185,MRI Tech,"Austin, PA",IL,78000,2025-06-03,Epic|MR Spectroscopy|IV Contrast|Patient Care|Siemens|GE|ACR Accreditation,Part-time,False
+J00186,MRI Technologist - Evenings,"Raleigh, PA",GA,115000,2026-10-09,Philips|GE|Patient Care|Image Post Processing|Pediatric MRI|3T|Quality Assurance,PRN,False
+J00187,Lead MRI Technologist,"Phoenix, NY",IL,,2026-08-22,MR Spectroscopy|Breast MRI|Pediatric MRI|Cardiac MRI|MRI Safety|Siemens|Philips,Full-time,False
+J00188,MRI Technologist PRN,"Tampa, MI",FL,70000,2025-09-05,1.5T|Siemens|IV Contrast,Part-time,False
+J00189,MRI Tech,"Tampa, FL",IL,,2025-03-24,Cerner|MR Spectroscopy|Philips,Part-time,False
+J00190,MRI Technologist - Evenings,"Dallas, PA",WA,104000,2025-08-17,Cerner|Patient Care|GE|3T|1.5T,PRN,False
+J00191,MRI Technologist PRN,"Chicago, AZ",OH,126000,2026-07-30,Patient Care|Pediatric MRI|Philips,Full-time,False
+J00192,MRI Tech,"Phoenix, PA",WA,,2025-06-06,Cerner|MR Spectroscopy|IV Contrast|PACS,Part-time,False
+J00193,Lead MRI Technologist,"Chicago, GA",CA,112000,2026-05-23,Epic|Philips|Cardiac MRI|Siemens|Cerner,Full-time,False
+J00194,MRI Tech,"Boston, IL",CA,,2026-10-07,Scheduling|IV Contrast|PACS,Part-time,False
+J00195,MRI Technologist,"Boston, NY",MI,,2026-02-26,ACR Accreditation|Scheduling|Epic|PACS|Philips|1.5T|IV Contrast,PRN,False
+J00196,Lead MRI Technologist,"Dallas, FL",AZ,,2025-02-10,3T|Epic|ACR Accreditation,PRN,False
+J00197,MRI Technologist - Evenings,"Raleigh, FL",TX,,2025-06-10,Cerner|Breast MRI|PACS|Python,PRN,False
+J00198,Lead MRI Technologist,"Chicago, IL",FL,101000,2026-05-17,Pediatric MRI|Anesthesia Support|Patient Care|Cardiac MRI|1.5T|PACS|MRI Safety,Full-time,False
+J00199,MRI Technologist PRN,"Boston, IL",NY,,2025-12-27,Philips|IV Contrast|Pediatric MRI|GE,Full-time,False
+J00200,MRI Technologist - Evenings,"Austin, FL",IL,103000,2025-11-19,1.5T|Cardiac MRI|PACS|Scheduling,Full-time,False
+J00201,MRI Tech,"Chicago, NC",IL,84000,2025-11-28,Pediatric MRI|Scheduling|MRI Safety|3T|Anesthesia Support|Epic,Full-time,False
+J00202,MRI Technologist PRN,"Tampa, MI",GA,95000,2026-05-16,Breast MRI|Cerner|1.5T|Philips|Siemens,Full-time,False
+J00203,Senior MRI Technologist,"Houston, NY",WA,72000,2025-03-18,MR Spectroscopy|Scheduling|Cardiac MRI|3T,Full-time,False
+J00204,Lead MRI Technologist,"Dallas, FL",WA,89000,2025-02-18,MR Spectroscopy|Patient Care|Quality Assurance|3T|Cardiac MRI|Philips|Siemens,Part-time,False
+J00205,MRI Technologist PRN,"Raleigh, GA",TX,,2025-12-23,Cardiac MRI|Pediatric MRI|1.5T|IV Contrast|Epic|Scheduling|Breast MRI,PRN,False
+J00206,MRI Technologist,"Raleigh, PA",OH,,2025-10-02,Cardiac MRI|PACS|Siemens|Breast MRI|Pediatric MRI|IV Contrast|MRI Safety,Part-time,False
+J00207,Senior MRI Technologist,"Tampa, GA",AZ,89000,2025-04-19,Image Post Processing|Cardiac MRI|PACS|IV Contrast|Patient Care|MR Spectroscopy,Full-time,True
+J00208,MRI Tech,"Raleigh, CA",PA,114000,2025-06-19,GE|IV Contrast|Anesthesia Support,Full-time,False
+J00209,Lead MRI Technologist,"Dallas, WA",GA,,2026-06-20,Siemens|Breast MRI|1.5T|Scheduling|MR Spectroscopy|Cardiac MRI|Epic,Full-time,False
+J00210,MRI Tech,"Phoenix, CA",NY,,2026-09-17,Scheduling|Quality Assurance|Epic|Breast MRI|Siemens,Full-time,False
+J00211,MRI Technologist,"Houston, GA",TX,,2025-06-03,GE|Philips|PACS|Siemens|MRI Safety|Breast MRI|Patient Care,Part-time,False
+J00212,MRI Technologist PRN,"Tampa, AZ",FL,,2025-07-21,Pediatric MRI|Philips|Siemens|Quality Assurance,Full-time,False
+J00213,MRI Technologist - Evenings,"Raleigh, GA",FL,88000,2025-01-23,Philips|3T|ACR Accreditation|Cerner|GE|PACS|Cardiac MRI,Full-time,False
+J00214,Senior MRI Technologist,"Tampa, CA",MI,,2025-03-13,1.5T|Patient Care|PACS|Cerner|MRI Safety|MR Spectroscopy,Full-time,False
+J00215,MRI Technologist PRN,"Phoenix, FL",NC,133000,2025-10-01,Scheduling|Anesthesia Support|Epic|3T,Full-time,False
+J00216,MRI Technologist PRN,"Boston, AZ",NC,61000,2026-08-23,Image Post Processing|ACR Accreditation|1.5T,PRN,False
+J00217,MRI Technologist - Evenings,"Austin, FL",OH,,2026-01-29,IV Contrast|Patient Care|Siemens,Part-time,False
+J00218,MRI Technologist PRN,"Austin, NC",NY,63000,2026-04-06,MR Spectroscopy|Cerner|Philips|Patient Care|IV Contrast,PRN,False
+J00219,Lead MRI Technologist,"Austin, TX",PA,111000,2025-03-05,Breast MRI|Epic|IV Contrast,PRN,False
+J00220,Senior MRI Technologist,"Chicago, IL",WA,86000,2025-06-20,Image Post Processing|3T|MR Spectroscopy|1.5T|Anesthesia Support|Patient Care,PRN,False
+J00221,MRI Tech,"Tampa, CA",FL,117000,2026-01-31,PACS|ACR Accreditation|Anesthesia Support|Siemens,PRN,False
+J00222,MRI Technologist PRN,"Phoenix, NC",NY,112000,2025-10-03,MRI Safety|Philips|3T,PRN,False
+J00223,Senior MRI Technologist,"Phoenix, CA",OH,,2026-01-18,Scheduling|Siemens|Cardiac MRI|Epic,PRN,False
+J00224,Senior MRI Technologist,"Houston, NC",WA,142000,2025-09-17,Breast MRI|Cerner|Epic|MR Spectroscopy|ACR Accreditation|PACS|Philips,Full-time,False
+J00225,MRI Tech,"Raleigh, OH",TX,82000,2026-02-15,Cardiac MRI|1.5T|Cerner,Full-time,False
+J00226,Lead MRI Technologist,"Chicago, AZ",NC,,2025-06-19,Patient Care|Breast MRI|Epic,Full-time,False
+J00227,MRI Technologist,"Phoenix, CA",CA,123000,2025-07-07,Epic|Siemens|Cerner|MRI Safety|Cardiac MRI|GE,Part-time,False
+J00228,Senior MRI Technologist,"Boston, NY",OH,145000,2025-07-08,Breast MRI|Epic|Patient Care|IV Contrast,Full-time,False
+J00229,MRI Technologist PRN,"Houston, NC",NC,134000,2026-04-09,GE|3T|ACR Accreditation|MRI Safety,Full-time,False
+J00230,MRI Technologist PRN,"Chicago, IL",MI,111000,2025-10-24,Patient Care|ACR Accreditation|Siemens|PACS|MRI Safety,Part-time,False
+J00231,MRI Tech,"Tampa, TX",TX,102000,2026-08-07,3T|Image Post Processing|Cerner|Philips|IV Contrast|1.5T,PRN,False
+J00232,MRI Tech,"Boston, PA",CA,,2025-06-15,3T|1.5T|Image Post Processing|Patient Care|MR Spectroscopy|Cerner,PRN,False
+J00233,Senior MRI Technologist,"Phoenix, NY",FL,87000,2025-08-15,Cerner|GE|IV Contrast,PRN,False
+J00234,Senior MRI Technologist,"Phoenix, GA",CA,118000,2025-11-08,ACR Accreditation|Siemens|MR Spectroscopy|Cerner|Cardiac MRI|Scheduling|MRI Safety,PRN,False
+J00235,MRI Technologist PRN,"Houston, MI",TX,106000,2025-09-05,Anesthesia Support|PACS|Siemens|Philips|1.5T|GE,Part-time,True
+J00236,MRI Technologist PRN,"Austin, TX",AZ,,2025-11-22,Philips|Pediatric MRI|Epic|1.5T,Part-time,False
+J00237,Senior MRI Technologist,"Tampa, TX",OH,78000,2025-02-27,ACR Accreditation|Image Post Processing|Philips|GE,PRN,False
+J00238,MRI Technologist PRN,"Austin, CA",MI,123000,2026-01-20,Philips|MRI Safety|Siemens|ACR Accreditation|Cardiac MRI|Pediatric MRI|Breast MRI|Python,Full-time,True
+J00239,Senior MRI Technologist,"Boston, OH",IL,145000,2025-06-29,Cerner|Pediatric MRI|IV Contrast|Image Post Processing|MRI Safety,Part-time,False
+J00240,MRI Technologist - Evenings,"Boston, MI",WA,,2025-04-27,Pediatric MRI|Cardiac MRI|Scheduling,Full-time,False
+J00241,Senior MRI Technologist,"Chicago, PA",WA,134000,2026-07-02,Scheduling|Pediatric MRI|Epic|IV Contrast|Patient Care|MRI Safety,Full-time,False
+J00242,MRI Technologist PRN,"Dallas, MI",CA,129000,2026-05-18,GE|1.5T|Anesthesia Support,Part-time,False
+J00243,Senior MRI Technologist,"Dallas, AZ",NY,93000,2025-11-30,MRI Safety|3T|Cardiac MRI|ACR Accreditation|Breast MRI|PACS,Part-time,False
+J00244,MRI Technologist - Evenings,"Raleigh, PA",FL,,2025-10-30,Cerner|Siemens|IV Contrast,Part-time,False
+J00245,Lead MRI Technologist,"Raleigh, PA",TX,119000,2026-01-18,Siemens|Philips|1.5T|MR Spectroscopy|IV Contrast,Full-time,False
+J00246,Senior MRI Technologist,"Tampa, WA",AZ,115000,2026-06-12,IV Contrast|MR Spectroscopy|Philips|Breast MRI,PRN,False
+J00247,Lead MRI Technologist,"Houston, MI",FL,,2025-06-13,Patient Care|PACS|Breast MRI,Full-time,False
+J00248,MRI Technologist PRN,"Tampa, NY",IL,138000,2026-08-16,Scheduling|MR Spectroscopy|3T|GE|Epic|1.5T|Quality Assurance,Part-time,False
+J00249,Lead MRI Technologist,"Tampa, WA",CA,,2025-07-18,1.5T|PACS|Pediatric MRI|Image Post Processing|MR Spectroscopy|Patient Care,Full-time,False
+J00250,Senior MRI Technologist,"Austin, AZ",OH,115000,2025-01-28,Epic|Image Post Processing|Patient Care,Full-time,False
+J00251,MRI Technologist - Evenings,"Dallas, TX",FL,101000,2025-11-14,Cardiac MRI|ACR Accreditation|Quality Assurance|PACS|Siemens|Cerner,PRN,False
+J00252,MRI Technologist PRN,"Raleigh, GA",PA,136000,2026-04-20,Pediatric MRI|Cerner|3T|Cardiac MRI|Breast MRI,PRN,True
+J00253,MRI Technologist - Evenings,"Phoenix, FL",IL,,2026-08-11,Pediatric MRI|PACS|Breast MRI|Quality Assurance|Image Post Processing|Anesthesia Support,Full-time,False
+J00254,MRI Technologist,"Chicago, PA",FL,,2026-03-13,IV Contrast|Breast MRI|Cardiac MRI|Siemens,Part-time,False
+J00255,MRI Tech,"Boston, IL",TX,,2026-08-10,PACS|IV Contrast|3T|ACR Accreditation|Epic|1.5T|GE,Part-time,False
+J00256,Senior MRI Technologist,"Chicago, FL",NC,118000,2026-01-14,GE|1.5T|Breast MRI,Part-time,False
+J00257,MRI Tech,"Houston, NY",FL,,2026-08-20,PACS|Quality Assurance|MR Spectroscopy,Part-time,False
+J00258,MRI Technologist PRN,"Chicago, NY",IL,,2025-03-19,Breast MRI|Siemens|Image Post Processing|GE,PRN,False
+J00259,MRI Technologist,"Dallas, MI",MI,126000,2025-03-29,ACR Accreditation|IV Contrast|Quality Assurance|MR Spectroscopy,PRN,False
+J00260,Senior MRI Technologist,"Austin, OH",FL,,2025-07-11,Image Post Processing|Breast MRI|Patient Care|Cerner|Epic,Full-time,False
+J00261,MRI Technologist PRN,"Raleigh, IL",OH,63000,2025-05-12,Siemens|Cardiac MRI|1.5T,Full-time,False
+J00262,MRI Technologist PRN,"Boston, CA",MI,144000,2026-04-06,Breast MRI|Anesthesia Support|Image Post Processing|Patient Care|3T|GE|Siemens,Full-time,False
+J00263,MRI Technologist - Evenings,"Raleigh, OH",PA,91000,2025-01-30,MRI Safety|Epic|Patient Care,PRN,False
+J00264,Senior MRI Technologist,"Phoenix, GA",WA,83000,2025-03-06,Epic|PACS|Anesthesia Support|Siemens|Scheduling|3T|MRI Safety,Full-time,False
+J00265,MRI Technologist PRN,"Boston, NC",GA,97000,2025-08-27,Cerner|Pediatric MRI|Anesthesia Support|ACR Accreditation|Cardiac MRI|Siemens,Full-time,False
+J00266,MRI Technologist - Evenings,"Houston, GA",PA,90000,2025-09-25,Anesthesia Support|MRI Safety|Cerner|Breast MRI|Cardiac MRI|Scheduling,Part-time,False
+J00267,MRI Tech,"Tampa, GA",CA,65000,2026-10-02,Quality Assurance|Cerner|3T|MR Spectroscopy|GE|PACS,PRN,False
+J00268,MRI Technologist - Evenings,"Tampa, GA",GA,85000,2025-08-11,IV Contrast|Cerner|1.5T|Python,PRN,False
+J00269,MRI Technologist - Evenings,"Boston, CA",IL,,2025-12-02,GE|IV Contrast|Breast MRI|3T|MR Spectroscopy,Part-time,False
+J00270,MRI Technologist - Evenings,"Phoenix, CA",NC,96000,2025-05-13,Siemens|Patient Care|Image Post Processing,Full-time,False
+J00271,MRI Technologist - Evenings,"Austin, GA",NC,124000,2026-06-20,Patient Care|MR Spectroscopy|Siemens|1.5T|Image Post Processing|MRI Safety|Scheduling,Full-time,True
+J00272,MRI Technologist PRN,"Houston, FL",PA,78000,2025-08-30,MR Spectroscopy|Siemens|Quality Assurance,Part-time,False
+J00273,Senior MRI Technologist,"Chicago, OH",CA,130000,2025-12-30,Breast MRI|ACR Accreditation|Cerner|Pediatric MRI,Full-time,True
+J00274,Senior MRI Technologist,"Phoenix, PA",OH,,2025-01-09,Philips|MRI Safety|PACS|Cardiac MRI|Epic|Image Post Processing|Pediatric MRI,Part-time,False
+J00275,Lead MRI Technologist,"Dallas, NY",CA,76000,2026-06-20,MR Spectroscopy|PACS|IV Contrast,Full-time,False
+J00276,MRI Technologist - Evenings,"Tampa, FL",GA,,2025-12-05,Patient Care|3T|PACS|ACR Accreditation|MRI Safety|Breast MRI,PRN,False
+J00277,MRI Technologist PRN,"Austin, MI",NY,141000,2025-05-05,Siemens|Anesthesia Support|Cerner,Full-time,False
+J00278,MRI Technologist PRN,"Phoenix, GA",WA,118000,2026-02-12,PACS|Scheduling|Breast MRI|GE|1.5T|Siemens,Full-time,False
+J00279,Lead MRI Technologist,"Austin, MI",IL,,2026-06-11,Siemens|1.5T|IV Contrast|3T|Cerner|Pediatric MRI,Full-time,False
+J00280,MRI Technologist,"Houston, TX",GA,,2025-03-22,Breast MRI|ACR Accreditation|Philips|IV Contrast|Siemens,PRN,False
+J00281,Senior MRI Technologist,"Houston, TX",IL,107000,2026-07-03,Siemens|Cardiac MRI|Quality Assurance|1.5T|ACR Accreditation|PACS,Part-time,False
+J00282,MRI Tech,"Dallas, TX",WA,87000,2025-11-18,1.5T|3T|ACR Accreditation|Siemens|MRI Safety|Scheduling|Quality Assurance,PRN,False
+J00283,Lead MRI Technologist,"Phoenix, IL",OH,109000,2025-10-23,IV Contrast|ACR Accreditation|Patient Care|1.5T,PRN,False
+J00284,MRI Technologist - Evenings,"Tampa, AZ",WA,85000,2026-04-14,PACS|GE|Quality Assurance,PRN,False
+J00285,MRI Technologist - Evenings,"Raleigh, TX",FL,,2025-10-15,Image Post Processing|Cardiac MRI|PACS|Patient Care|Siemens|Breast MRI,PRN,False
+J00286,MRI Tech,"Raleigh, NY",NY,,2025-11-08,1.5T|Pediatric MRI|Scheduling|MR Spectroscopy|Anesthesia Support,Part-time,False
+J00287,Senior MRI Technologist,"Chicago, NY",TX,,2025-11-15,GE|3T|Scheduling|Anesthesia Support,PRN,False
+J00288,MRI Tech,"Chicago, GA",PA,82000,2025-04-24,Cerner|Anesthesia Support|Image Post Processing|Quality Assurance,PRN,True
+J00289,MRI Technologist,"Tampa, FL",PA,127000,2026-08-29,Siemens|MRI Safety|Cardiac MRI|Image Post Processing,Full-time,False
+J00290,MRI Technologist,"Chicago, GA",GA,,2025-07-12,1.5T|Scheduling|ACR Accreditation|MR Spectroscopy|Siemens|Quality Assurance|Epic,Full-time,False
+J00291,MRI Technologist - Evenings,"Dallas, GA",PA,,2025-05-18,1.5T|Quality Assurance|Pediatric MRI|MR Spectroscopy|Anesthesia Support,PRN,False
+J00292,Lead MRI Technologist,"Austin, IL",NY,,2026-07-21,GE|ACR Accreditation|IV Contrast|Pediatric MRI|Scheduling|MR Spectroscopy|Anesthesia Support,Full-time,False
+J00293,MRI Technologist - Evenings,"Houston, CA",OH,116000,2026-05-26,MR Spectroscopy|Siemens|Quality Assurance|MRI Safety|Python,Full-time,False
+J00294,MRI Technologist,"Boston, MI",MI,,2025-06-08,Pediatric MRI|Anesthesia Support|Patient Care|Quality Assurance|3T,Full-time,False
+J00295,Lead MRI Technologist,"Phoenix, CA",AZ,,2026-05-09,IV Contrast|Cerner|Philips|Scheduling|MRI Safety|Siemens|Epic,PRN,False
+J00296,Lead MRI Technologist,"Phoenix, WA",CA,106000,2026-10-02,PACS|Pediatric MRI|1.5T|IV Contrast|Scheduling,Part-time,False
+J00297,MRI Technologist,"Raleigh, AZ",OH,,2025-10-11,ACR Accreditation|IV Contrast|Anesthesia Support|MR Spectroscopy|Image Post Processing,Part-time,False
+J00298,MRI Technologist,"Dallas, GA",PA,,2026-05-12,ACR Accreditation|Patient Care|1.5T|Breast MRI,Full-time,False
+J00299,MRI Technologist,"Chicago, NC",TX,117000,2026-02-16,Anesthesia Support|GE|Patient Care|Scheduling,Full-time,False
+J00300,MRI Technologist,"Houston, AZ",TX,,2025-05-13,1.5T|IV Contrast|Cerner|PACS|Cardiac MRI,Full-time,False
+J00301,Lead MRI Technologist,"Dallas, IL",AZ,124000,2026-04-23,MRI Safety|1.5T|Patient Care|Scheduling|Breast MRI,PRN,False
+J00302,MRI Tech,"Dallas, AZ",WA,80000,2026-10-21,IV Contrast|GE|Scheduling,Full-time,False
+J00303,MRI Technologist PRN,"Chicago, NY",MI,76000,2025-12-14,Philips|1.5T|Quality Assurance|MRI Safety|Breast MRI,Part-time,False
+J00304,MRI Technologist - Evenings,"Chicago, AZ",WA,62000,2025-06-12,GE|Image Post Processing|Scheduling|Anesthesia Support|Cardiac MRI,Full-time,False
+J00305,MRI Technologist - Evenings,"Tampa, IL",WA,113000,2026-03-08,Pediatric MRI|Patient Care|Cardiac MRI|PACS,Full-time,False
+J00306,MRI Technologist PRN,"Chicago, PA",AZ,118000,2026-03-06,Cardiac MRI|3T|1.5T|GE|Quality Assurance,Part-time,False
+J00307,Senior MRI Technologist,"Dallas, GA",FL,123000,2025-09-17,Siemens|Pediatric MRI|Breast MRI,Part-time,False
+J00308,MRI Technologist PRN,"Boston, FL",PA,134000,2025-04-26,1.5T|3T|Pediatric MRI,PRN,False
+J00309,MRI Technologist,"Austin, PA",FL,130000,2025-12-18,ACR Accreditation|MRI Safety|Pediatric MRI|Quality Assurance|Philips|Cardiac MRI,PRN,False
+J00310,MRI Technologist,"Phoenix, PA",WA,62000,2026-07-14,Scheduling|Pediatric MRI|Siemens|3T|Image Post Processing|Cerner,PRN,False
+J00311,Senior MRI Technologist,"Austin, PA",WA,95000,2026-06-29,Patient Care|Pediatric MRI|Breast MRI|Scheduling|Cardiac MRI|MRI Safety,Full-time,False
+J00312,MRI Technologist PRN,"Dallas, TX",WA,112000,2025-06-14,Siemens|PACS|Cerner|MR Spectroscopy|ACR Accreditation|1.5T|GE,Full-time,False
+J00313,MRI Technologist,"Phoenix, WA",AZ,72000,2025-01-23,Epic|Patient Care|Philips|Cerner|3T,PRN,False
+J00314,MRI Tech,"Chicago, WA",TX,120000,2026-06-04,Breast MRI|Image Post Processing|Scheduling|Cardiac MRI|ACR Accreditation,Full-time,False
+J00315,MRI Technologist - Evenings,"Austin, MI",OH,90000,2026-02-11,Scheduling|ACR Accreditation|Siemens|Epic|Image Post Processing|Anesthesia Support,Full-time,False
+J00316,Senior MRI Technologist,"Tampa, OH",TX,83000,2025-06-20,MR Spectroscopy|Scheduling|Cardiac MRI|ACR Accreditation,Part-time,False
+J00317,Lead MRI Technologist,"Chicago, MI",NY,,2025-01-06,Anesthesia Support|MR Spectroscopy|ACR Accreditation,Full-time,False
+J00318,MRI Technologist PRN,"Dallas, PA",OH,,2026-05-23,MRI Safety|Anesthesia Support|ACR Accreditation,Full-time,False
+J00319,MRI Technologist,"Phoenix, MI",AZ,75000,2025-09-30,PACS|Breast MRI|1.5T,Full-time,False
+J00320,MRI Technologist - Evenings,"Houston, GA",GA,135000,2025-11-15,ACR Accreditation|Quality Assurance|Anesthesia Support|GE,PRN,False
+J00321,MRI Technologist,"Austin, NC",PA,58000,2026-01-28,Image Post Processing|ACR Accreditation|Philips,Full-time,False
+J00322,MRI Technologist - Evenings,"Chicago, FL",NC,,2025-11-04,MRI Safety|Siemens|Philips|Image Post Processing,PRN,False
+J00323,Senior MRI Technologist,"Tampa, NC",PA,103000,2025-04-24,Cerner|Scheduling|1.5T|MRI Safety|Quality Assurance|Breast MRI,Full-time,False
+J00324,MRI Technologist,"Raleigh, NY",WA,75000,2025-01-12,Anesthesia Support|Quality Assurance|GE|PACS,Full-time,False
+J00325,MRI Technologist,"Tampa, FL",NY,132000,2026-06-08,Epic|GE|Cerner,Full-time,False
+J00326,Lead MRI Technologist,"Chicago, WA",NY,,2025-01-28,Breast MRI|Pediatric MRI|Anesthesia Support|Quality Assurance,Part-time,False
+J00327,MRI Technologist,"Raleigh, GA",NC,60000,2025-03-28,Pediatric MRI|Siemens|Scheduling|MR Spectroscopy|Breast MRI|3T|IV Contrast,PRN,False
+J00328,Lead MRI Technologist,"Boston, CA",IL,143000,2025-02-23,Siemens|Philips|MRI Safety,Full-time,False
+J00329,MRI Technologist - Evenings,"Tampa, IL",NY,89000,2025-07-10,Breast MRI|GE|Pediatric MRI,Part-time,False
+J00330,Senior MRI Technologist,"Austin, WA",TX,,2026-05-28,1.5T|Philips|MRI Safety|Anesthesia Support,Full-time,False
+J00331,Senior MRI Technologist,"Houston, WA",AZ,121000,2025-01-16,Scheduling|Anesthesia Support|Pediatric MRI|3T|Breast MRI|PACS|Philips,Full-time,False
+J00332,MRI Technologist,"Tampa, IL",OH,124000,2025-12-16,1.5T|MRI Safety|Anesthesia Support|Pediatric MRI,Full-time,False
+J00333,MRI Technologist - Evenings,"Phoenix, FL",GA,80000,2025-11-28,Quality Assurance|IV Contrast|GE|Anesthesia Support|Image Post Processing|Cerner|Python,PRN,False
+J00334,Senior MRI Technologist,"Dallas, CA",NC,99000,2026-08-12,Philips|ACR Accreditation|Anesthesia Support|MR Spectroscopy|Cardiac MRI,Full-time,False
+J00335,MRI Technologist PRN,"Raleigh, MI",CA,128000,2025-12-30,Anesthesia Support|IV Contrast|ACR Accreditation|Quality Assurance|MR Spectroscopy,Part-time,False
+J00336,Lead MRI Technologist,"Phoenix, FL",NC,62000,2025-09-18,Philips|MRI Safety|Pediatric MRI,Full-time,False
+J00337,MRI Technologist PRN,"Chicago, NY",NC,118000,2026-07-04,GE|Breast MRI|1.5T|IV Contrast,Full-time,False
+J00338,Senior MRI Technologist,"Boston, NC",AZ,,2026-02-02,Pediatric MRI|MRI Safety|Anesthesia Support|Philips|1.5T,PRN,False
+J00339,MRI Technologist - Evenings,"Boston, FL",OH,61000,2025-01-22,Siemens|IV Contrast|3T|MR Spectroscopy,Full-time,False
+J00340,MRI Technologist,"Houston, OH",PA,,2026-10-16,Quality Assurance|Scheduling|Image Post Processing|Cardiac MRI|Patient Care|IV Contrast|MR Spectroscopy,PRN,False
+J00341,Senior MRI Technologist,"Dallas, TX",MI,105000,2025-03-17,MR Spectroscopy|Image Post Processing|PACS,Full-time,True
+J00342,MRI Tech,"Austin, TX",PA,73000,2026-05-10,Quality Assurance|GE|1.5T|MRI Safety|Epic,Full-time,False
+J00343,MRI Technologist PRN,"Chicago, IL",AZ,,2025-08-09,Image Post Processing|Siemens|Pediatric MRI|PACS,Full-time,False
+J00344,MRI Tech,"Austin, WA",NY,65000,2025-11-15,MR Spectroscopy|Patient Care|1.5T|3T|Anesthesia Support|GE,PRN,False
+J00345,MRI Technologist PRN,"Houston, MI",TX,,2025-02-19,Cerner|IV Contrast|GE|ACR Accreditation|3T,Full-time,False
+J00346,MRI Technologist - Evenings,"Houston, OH",IL,,2025-04-07,Pediatric MRI|Anesthesia Support|ACR Accreditation,Full-time,False
+J00347,MRI Technologist - Evenings,"Raleigh, AZ",OH,,2025-06-30,MR Spectroscopy|Philips|PACS|1.5T|Anesthesia Support|IV Contrast|Image Post Processing,Full-time,False
+J00348,MRI Tech,"Chicago, WA",TX,,2026-10-24,Siemens|Pediatric MRI|3T|PACS,Part-time,False
+J00349,Lead MRI Technologist,"Boston, MI",WA,140000,2026-08-24,PACS|Patient Care|ACR Accreditation,Full-time,False
+J00350,MRI Tech,"Austin, WA",WA,99000,2026-07-12,Cardiac MRI|MR Spectroscopy|Breast MRI|Scheduling|GE|Philips|PACS,PRN,False
+J00351,MRI Technologist - Evenings,"Austin, WA",NY,,2025-09-11,Scheduling|Patient Care|PACS|Epic|Philips,PRN,False
+J00352,MRI Technologist,"Boston, TX",AZ,97000,2025-01-16,Pediatric MRI|Cardiac MRI|Scheduling|Image Post Processing|MRI Safety,Full-time,False
+J00353,MRI Technologist PRN,"Austin, PA",NC,,2025-01-24,Cerner|Anesthesia Support|Pediatric MRI|Scheduling|PACS|Siemens,PRN,False
+J00354,Senior MRI Technologist,"Tampa, GA",CA,104000,2026-10-01,Scheduling|MRI Safety|3T|Image Post Processing|IV Contrast,Full-time,False
+J00355,MRI Technologist,"Phoenix, PA",MI,75000,2025-10-23,GE|Philips|ACR Accreditation|PACS,Full-time,False
+J00356,MRI Technologist - Evenings,"Austin, IL",FL,81000,2025-07-17,Epic|Anesthesia Support|ACR Accreditation|Cerner|Patient Care|Python,Full-time,False
+J00357,Senior MRI Technologist,"Chicago, PA",OH,81000,2025-12-12,1.5T|Anesthesia Support|MR Spectroscopy|Image Post Processing|Quality Assurance|3T|Patient Care,Full-time,False
+J00358,Lead MRI Technologist,"Raleigh, IL",NC,81000,2026-10-08,Image Post Processing|Quality Assurance|Scheduling|Cardiac MRI|MR Spectroscopy,Full-time,False
+J00359,MRI Technologist - Evenings,"Chicago, FL",FL,119000,2026-08-03,3T|Breast MRI|Siemens|Anesthesia Support|Image Post Processing|PACS,Full-time,False
+J00360,Lead MRI Technologist,"Boston, WA",AZ,86000,2026-05-02,ACR Accreditation|Quality Assurance|Cardiac MRI|MRI Safety|3T|IV Contrast,Full-time,False
+J00361,Lead MRI Technologist,"Raleigh, PA",WA,97000,2025-12-07,Scheduling|IV Contrast|Anesthesia Support|GE|Patient Care,Part-time,False
+J00362,Lead MRI Technologist,"Chicago, AZ",NC,97000,2025-02-16,GE|1.5T|Image Post Processing|Anesthesia Support|Pediatric MRI|3T|ACR Accreditation,PRN,False
+J00363,Senior MRI Technologist,"Houston, MI",FL,,2025-04-14,Image Post Processing|Cerner|Cardiac MRI|Philips|MRI Safety|MR Spectroscopy|ACR Accreditation|Python,Part-time,False
+J00364,Lead MRI Technologist,"Boston, OH",NY,,2025-06-28,1.5T|GE|Cerner|Cardiac MRI|Siemens,PRN,False
+J00365,Lead MRI Technologist,"Chicago, IL",NY,138000,2026-07-24,PACS|Scheduling|MR Spectroscopy|Breast MRI|Quality Assurance,PRN,False
+J00366,MRI Tech,"Chicago, WA",NC,79000,2025-05-18,Epic|Pediatric MRI|Anesthesia Support,Part-time,False
+J00367,Lead MRI Technologist,"Raleigh, TX",OH,95000,2025-10-06,PACS|ACR Accreditation|1.5T|Breast MRI|3T|Image Post Processing,Full-time,False
+J00368,MRI Technologist,"Tampa, PA",NC,97000,2026-09-14,Pediatric MRI|Image Post Processing|MRI Safety|ACR Accreditation|Cardiac MRI|Philips,Full-time,False
+J00369,Senior MRI Technologist,"Dallas, OH",CA,144000,2026-10-20,PACS|IV Contrast|Breast MRI,Part-time,False
+J00370,Lead MRI Technologist,"Chicago, PA",WA,67000,2025-08-01,ACR Accreditation|3T|Quality Assurance|Cerner|GE|IV Contrast|Python,Full-time,False
+J00371,MRI Technologist - Evenings,"Phoenix, NY",OH,,2026-03-03,Siemens|Image Post Processing|MRI Safety,Part-time,False
+J00372,Senior MRI Technologist,"Boston, NC",IL,139000,2026-06-15,Siemens|Breast MRI|PACS|Cerner|ACR Accreditation|Anesthesia Support,PRN,False
+J00373,MRI Technologist PRN,"Dallas, IL",WA,69000,2026-05-26,Pediatric MRI|GE|MRI Safety|Philips|Cardiac MRI|Siemens,Full-time,False
+J00374,MRI Technologist,"Chicago, MI",NC,60000,2025-09-25,Siemens|Image Post Processing|MRI Safety,Part-time,False
+J00375,MRI Technologist - Evenings,"Dallas, CA",GA,75000,2026-04-04,Anesthesia Support|Cerner|ACR Accreditation|Cardiac MRI|MR Spectroscopy|Python,Full-time,False
+J00376,MRI Tech,"Dallas, PA",NY,89000,2026-07-02,Anesthesia Support|Cerner|3T,Full-time,False
+J00377,Senior MRI Technologist,"Chicago, MI",FL,92000,2025-11-19,Siemens|Epic|Patient Care|Pediatric MRI,Part-time,False
+J00378,MRI Technologist - Evenings,"Austin, IL",NC,83000,2025-08-19,Cardiac MRI|PACS|Quality Assurance|ACR Accreditation|MRI Safety|Image Post Processing|IV Contrast,Full-time,False
+J00379,Lead MRI Technologist,"Dallas, WA",WA,,2025-09-03,Pediatric MRI|Cardiac MRI|PACS|Scheduling|GE,Full-time,False
+J00380,MRI Technologist - Evenings,"Houston, FL",MI,144000,2025-12-24,ACR Accreditation|Patient Care|3T|Anesthesia Support,PRN,False
+J00381,MRI Technologist - Evenings,"Dallas, WA",CA,,2025-07-07,Anesthesia Support|PACS|Siemens|Patient Care|Breast MRI,Full-time,False
+J00382,MRI Technologist - Evenings,"Raleigh, NC",IL,62000,2025-06-14,Quality Assurance|Cardiac MRI|Epic|IV Contrast|GE|Python,PRN,False
+J00383,MRI Technologist - Evenings,"Houston, TX",CA,94000,2025-11-16,Anesthesia Support|Cardiac MRI|PACS|Patient Care|1.5T,PRN,False
+J00384,MRI Technologist - Evenings,"Boston, IL",AZ,111000,2026-04-11,MR Spectroscopy|Epic|Pediatric MRI|3T,Full-time,False
+J00385,MRI Tech,"Phoenix, MI",FL,126000,2026-08-17,MRI Safety|Pediatric MRI|MR Spectroscopy|IV Contrast|3T,Full-time,False
+J00386,Senior MRI Technologist,"Dallas, GA",TX,103000,2025-02-17,MRI Safety|Scheduling|MR Spectroscopy|Philips|PACS|1.5T|Anesthesia Support,Part-time,False
+J00387,MRI Technologist PRN,"Phoenix, NC",NC,,2026-10-09,Scheduling|Pediatric MRI|Anesthesia Support|3T|MR Spectroscopy,PRN,False
+J00388,MRI Technologist,"Phoenix, GA",NC,63000,2026-06-07,MRI Safety|GE|Siemens|Anesthesia Support,Full-time,False
+J00389,MRI Technologist - Evenings,"Boston, TX",IL,,2025-11-12,Pediatric MRI|1.5T|MR Spectroscopy|Siemens,Full-time,False
+J00390,Lead MRI Technologist,"Austin, TX",PA,113000,2026-04-17,Philips|Cerner|Anesthesia Support|Scheduling|Breast MRI|IV Contrast,Full-time,False
+J00391,MRI Technologist,"Chicago, NY",OH,106000,2025-02-19,Epic|Scheduling|Quality Assurance|ACR Accreditation|Image Post Processing|Cardiac MRI|Pediatric MRI,PRN,False
+J00392,MRI Technologist PRN,"Houston, TX",GA,,2025-06-25,1.5T|Cardiac MRI|Anesthesia Support|ACR Accreditation,Full-time,False
+J00393,MRI Technologist - Evenings,"Austin, MI",GA,,2026-08-02,Cerner|Patient Care|1.5T|MRI Safety|Siemens,Part-time,True
+J00394,MRI Technologist - Evenings,"Boston, OH",NC,63000,2025-10-23,Philips|Patient Care|Anesthesia Support|ACR Accreditation|1.5T|PACS,PRN,False
+J00395,Senior MRI Technologist,"Austin, WA",NC,78000,2025-05-03,Patient Care|IV Contrast|Scheduling,PRN,False
+J00396,Lead MRI Technologist,"Chicago, GA",WA,137000,2025-06-13,GE|Image Post Processing|PACS|Epic,Full-time,False
+J00397,MRI Technologist - Evenings,"Tampa, CA",PA,82000,2025-04-23,MR Spectroscopy|Cardiac MRI|Epic|Patient Care|Python,Full-time,True
+J00398,MRI Tech,"Dallas, CA",WA,99000,2025-05-02,Cardiac MRI|Siemens|Scheduling|Quality Assurance|PACS|Python,PRN,True
+J00399,Lead MRI Technologist,"Dallas, WA",IL,98000,2026-07-24,Anesthesia Support|PACS|3T|GE,PRN,True
+J00400,MRI Technologist - Evenings,"Tampa, GA",PA,121000,2025-05-15,Anesthesia Support|Siemens|Breast MRI|Patient Care|MR Spectroscopy|Cerner,Part-time,False
+J00401,MRI Tech,"Chicago, OH",NC,60000,2025-05-30,Cerner|Epic|Image Post Processing,PRN,False
+J00402,Lead MRI Technologist,"Raleigh, OH",CA,,2025-01-08,MR Spectroscopy|Patient Care|PACS|Image Post Processing,Full-time,False
+J00403,MRI Tech,"Chicago, WA",AZ,108000,2026-06-07,Epic|Patient Care|Philips|PACS,Part-time,False
+J00404,MRI Technologist - Evenings,"Austin, TX",WA,113000,2026-07-15,1.5T|Siemens|GE,PRN,False
+J00405,MRI Technologist - Evenings,"Austin, FL",PA,,2026-07-09,Epic|Anesthesia Support|PACS|MR Spectroscopy|Patient Care|Cerner,Full-time,False
+J00406,MRI Technologist - Evenings,"Dallas, PA",NC,66000,2026-01-16,Siemens|MR Spectroscopy|Epic|Breast MRI,PRN,False
+J00407,MRI Technologist,"Tampa, WA",TX,133000,2025-07-13,1.5T|3T|Patient Care|Image Post Processing|Quality Assurance|Epic|MR Spectroscopy,Full-time,False
+J00408,MRI Tech,"Tampa, MI",TX,108000,2025-01-28,Breast MRI|Patient Care|MR Spectroscopy|Scheduling|Quality Assurance|MRI Safety,Full-time,False
+J00409,Senior MRI Technologist,"Dallas, OH",AZ,105000,2026-06-02,PACS|Cerner|Quality Assurance|GE|ACR Accreditation|1.5T|Anesthesia Support,Full-time,False
+J00410,MRI Technologist,"Tampa, WA",OH,,2025-11-20,IV Contrast|3T|Breast MRI|Cerner|MR Spectroscopy|Cardiac MRI,PRN,False
+J00411,MRI Technologist PRN,"Dallas, IL",WA,77000,2025-08-06,MRI Safety|Image Post Processing|PACS,Part-time,False
+J00412,MRI Technologist,"Raleigh, GA",AZ,83000,2025-08-05,Anesthesia Support|PACS|Image Post Processing,Full-time,False
+J00413,Senior MRI Technologist,"Austin, FL",NY,,2025-08-23,Image Post Processing|IV Contrast|ACR Accreditation|Siemens|Philips|Patient Care|Breast MRI,Full-time,False
+J00414,Senior MRI Technologist,"Raleigh, PA",NC,107000,2026-01-02,Pediatric MRI|MRI Safety|Patient Care|Philips|Quality Assurance|Epic|Anesthesia Support,Full-time,False
+J00415,MRI Tech,"Tampa, NY",FL,126000,2025-05-01,1.5T|Siemens|MR Spectroscopy|PACS|Cerner|3T|Scheduling,PRN,False
+J00416,MRI Technologist - Evenings,"Tampa, NC",OH,134000,2025-01-03,Cardiac MRI|MRI Safety|Siemens|1.5T|Patient Care|PACS|Python,Full-time,False
+J00417,MRI Technologist,"Phoenix, TX",MI,,2025-02-05,ACR Accreditation|IV Contrast|Anesthesia Support|Cerner|Siemens,Part-time,False
+J00418,Lead MRI Technologist,"Chicago, FL",PA,58000,2026-08-22,Cardiac MRI|Pediatric MRI|1.5T|PACS,PRN,False
+J00419,MRI Technologist PRN,"Houston, WA",TX,,2025-07-03,Anesthesia Support|Philips|1.5T|Image Post Processing|3T|MRI Safety|Pediatric MRI,Part-time,False
+J00420,MRI Technologist - Evenings,"Austin, IL",OH,58000,2025-08-09,3T|Breast MRI|Quality Assurance|Cerner|Philips|GE,Full-time,False

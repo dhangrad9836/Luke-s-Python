@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRI Data Lab - a 4-week Python bootcamp for MRI technologists</title>
+<meta name="description" content="Learn Python for data analysis in 4 weeks. Follow Luke Barousse's course outline, using MRI department data. Lessons, examples, problems and capstone projects.">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%2338d8f0' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2338d8f0'/%3E%3C/svg%3E">
+</head>
+<body data-page="home">
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#38d8f0"/><stop offset="1" stop-color="#b09bff"/>
+        </linearGradient></defs>
+        <circle cx="16" cy="16" r="14" fill="none" stroke="url(#lg)" stroke-width="2"/>
+        <circle cx="16" cy="16" r="8.5" fill="none" stroke="url(#lg)" stroke-width="2" opacity=".65"/>
+        <circle cx="16" cy="16" r="2.6" fill="#38d8f0"/>
+      </svg>
+      <span>MRI Data Lab<small>Python bootcamp</small></span>
+    </a>
+    <nav class="nav">
+      <a data-nav="home" href="index.html">Home</a>
+      <a data-nav="curriculum" href="curriculum.html">Outline</a>
+      <a data-nav="projects" href="projects.html">Projects</a>
+      <div class="weekstrip" aria-label="Weeks">
+        <a data-weeklink="1" href="week.html?w=1">1</a>
+        <a data-weeklink="2" href="week.html?w=2">2</a>
+        <a data-weeklink="3" href="week.html?w=3">3</a>
+        <a data-weeklink="4" href="week.html?w=4">4</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">4-week bootcamp &middot; Python + MRI data</span>
+      <h1>Learn Python on data<br>you <span class="grad">already understand</span>.</h1>
+      <p class="lead">A full Python for data analysis bootcamp, built on MRI department data: exam logs, scanner QA and MRI job postings. The lesson order follows Luke Barousse's course. Every lesson has code you can run in VS Code, a walkthrough problem and a solo problem.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="week.html?w=1">Start week 1 &rarr;</a>
+        <a class="btn btn-ghost" href="curriculum.html">See the full outline</a>
+      </div>
+      <div class="chip-row" style="margin-top:1.4rem">
+        <span class="chip chip-cyan">37 lessons</span>
+        <span class="chip">24 practice problems</span>
+        <span class="chip">4 weekly projects</span>
+        <span class="chip">6 big projects</span>
+        <span class="chip">3 MRI datasets</span>
+      </div>
+    </div>
+    <div class="scan-art" aria-hidden="true">
+      <svg viewBox="0 0 240 240">
+        <defs>
+          <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#38d8f0"/><stop offset="1" stop-color="#b09bff"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#38d8f0" stop-opacity=".28"/>
+            <stop offset="1" stop-color="#38d8f0" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="120" cy="120" r="112" fill="url(#glow)"/>
+        <circle cx="120" cy="120" r="100" fill="none" stroke="url(#ring)" stroke-width="1.5" opacity=".45"/>
+        <circle cx="120" cy="120" r="78" fill="none" stroke="url(#ring)" stroke-width="2" opacity=".7"/>
+        <circle cx="120" cy="120" r="56" fill="none" stroke="url(#ring)" stroke-width="2.5"/>
+        <circle cx="120" cy="120" r="30" fill="none" stroke="#38d8f0" stroke-width="1" opacity=".5"/>
+        <path d="M120 8v22M120 210v22M8 120h22M210 120h22" stroke="#38d8f0" stroke-width="2" opacity=".7"/>
+        <ellipse cx="120" cy="120" rx="14" ry="24" fill="none" stroke="#b09bff" stroke-width="2" opacity=".8"/>
+        <circle cx="120" cy="120" r="3" fill="#38d8f0"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>The plan</h2>
+        <p>Four weeks, about 5 to 6 focused hours a day. Week 1 and 2 build the Python base. Week 3 adds charts and advanced Pandas. Week 4 is advanced charts, Seaborn and your portfolio project.</p>
+      </div>
+      <a class="btn btn-sm btn-ghost" href="curriculum.html">Lesson order</a>
+    </div>
+    <div class="grid grid-4" id="week-tiles"></div>
+    <div class="grid grid-2" style="margin-top:1.6rem">
+      <div class="card">
+        <h3>Your progress</h3>
+        <div id="overall"></div>
+        <button class="btn btn-sm btn-ghost" style="margin-top:1rem" onclick="if(confirm('Clear all saved progress in this browser?')) MRILab.reset()">Reset progress</button>
+      </div>
+      <div class="card">
+        <h3>What you need</h3>
+        <p class="muted small" style="margin-bottom:.6rem">No coding experience. You need a laptop, Anaconda, VS Code and the files in this folder.</p>
+        <div class="grid grid-3" style="gap:.8rem">
+          <div><div class="ref small muted">Lessons</div><div style="font-size:1.7rem;font-weight:700" id="stat-lessons">37</div></div>
+          <div><div class="ref small muted">Problems</div><div style="font-size:1.7rem;font-weight:700" id="stat-problems">24</div></div>
+          <div><div class="ref small muted">Projects</div><div style="font-size:1.7rem;font-weight:700" id="stat-projects">6 + 4</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>How each lesson works</h2>
+        <p>Every lesson follows the same four steps. Do not skip the last one: the checkpoint is the proof that you can use the code without help.</p>
+      </div>
+    </div>
+    <div class="grid grid-4">
+      <div class="card">
+        <span class="chip chip-cyan">1 &middot; Read</span>
+        <h3 style="margin-top:.7rem">Concept, then code</h3>
+        <p class="small muted">A short explanation in plain words. Then a code block you can copy. The code uses the MRI datasets in <code>data/</code>.</p>
+      </div>
+      <div class="card">
+        <span class="chip chip-cyan">2 &middot; Type</span>
+        <h3 style="margin-top:.7rem">Run it yourself</h3>
+        <p class="small muted">Paste the code into VS Code and run it. Change one value. Predict the output before you press Run.</p>
+      </div>
+      <div class="card">
+        <span class="chip chip-amber">3 &middot; Solve</span>
+        <h3 style="margin-top:.7rem">Walkthrough, then solo</h3>
+        <p class="small muted">The walkthrough problem has hints and a full solution. The solo problem does not give you the answer first. Try it alone.</p>
+      </div>
+      <div class="card">
+        <span class="chip chip-violet">4 &middot; Check</span>
+        <h3 style="margin-top:.7rem">Checkpoint and mark</h3>
+        <p class="small muted">Say the checkpoint out loud, or write the code from a blank file. Then mark the lesson complete. Progress saves in your browser.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Set up VS Code</h2>
+        <p>Do this once, before lesson 1. Use the Anaconda distribution: it brings Python and the data libraries in one install.</p>
+      </div>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>1. Install the tools</h3>
+        <ol class="small">
+          <li>Install <a href="https://www.anaconda.com/download/success" target="_blank" rel="noopener">Anaconda</a>. Let it register Python.</li>
+          <li>Install <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">VS Code</a>.</li>
+          <li>In VS Code, install the extensions <strong>Python</strong> and <strong>Jupyter</strong> (both from Microsoft).</li>
+        </ol>
+        <h3 style="margin-top:1.2rem">2. Open this folder</h3>
+        <p class="small muted">Open the whole project folder in VS Code. Then check that Python finds the data files.</p>
+        <div class="code">
+          <div class="code-head"><span>terminal</span></div>
+          <pre><code>python -c "import pandas, matplotlib, seaborn; print('ready')"</code></pre>
+        </div>
+      </div>
+      <div class="card">
+        <h3>3. Make your workspace</h3>
+        <p class="small muted">Keep your own work in one folder. Run every script from the project root so the relative paths work.</p>
+        <div class="code">
+          <div class="code-head"><span>folder layout</span></div>
+          <pre><code>python-mri-bootcamp/
+  data/
+    mri_exams.csv
+    mri_qa.csv
+    mri_job_postings.csv
+  output/          &lt;- save your figures here
+  week1/           &lt;- your notebooks and scripts
+  week2/
+  week3/
+  week4/</code></pre>
+        </div>
+        <p class="small muted">First check in Python: load the exam log and look at it.</p>
+        <div class="code">
+          <div class="code-head"><span>python</span></div>
+          <pre><code>import pandas as pd
+
+exams = pd.read_csv('data/mri_exams.csv')
+print(exams.shape)
+print(exams.head())</code></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>The datasets</h2>
+        <p>Three synthetic files. They act like a real MRI department: messy department names, missing scores, repeated rows, contrast flags and pipe-separated skills.</p>
+      </div>
+      <a class="btn btn-sm btn-ghost" href="week.html?w=2">Start with Pandas &rarr;</a>
+    </div>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>File</th><th>Rows</th><th>What is in it</th><th>Columns</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><code>data/mri_exams.csv</code></td>
+            <td class="ref">520</td>
+            <td>One row per MRI exam: patient age, scanner, body region, sequences, minutes, contrast, status and a patient score.</td>
+            <td class="small muted">exam_id, exam_date, department, scanner_id, body_region, exam_type, patient_age, patient_sex, sequence_count, scan_minutes, contrast_used, tech_level, status, patient_score</td>
+          </tr>
+          <tr>
+            <td><code>data/mri_qa.csv</code></td>
+            <td class="ref">144</td>
+            <td>Monthly scanner QA: signal to noise ratio, uniformity, ghosting, downtime and service tickets.</td>
+            <td class="small muted">scanner_id, qa_month, snr, uniformity_pct, ghosting_pct, downtime_hours, tickets_opened</td>
+          </tr>
+          <tr>
+            <td><code>data/mri_job_postings.csv</code></td>
+            <td class="ref">420</td>
+            <td>MRI job ads with salary, location, schedule and a pipe-separated skill list. This is the course's job data, translated to MRI.</td>
+            <td class="small muted">job_id, job_title, job_location, job_state, salary_year_avg, job_posted_date, job_skills, schedule_type, work_from_home</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted" style="margin-top:1rem">The data is generated by <code>scripts/make_data.py</code>. It contains no patient information. You can rebuild it at any time.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Finish with real projects</h2>
+        <p>One guided portfolio project and a solo version. Two guided capstones. Two solo capstones that act as the final exam. Each one has a rubric out of 100.</p>
+      </div>
+      <a class="btn btn-sm btn-primary" href="projects.html">See the projects &rarr;</a>
+    </div>
+    <div class="grid grid-3">
+      <div class="card"><span class="badge-level lvl-guided">Guided</span><h3 style="margin-top:.6rem">MRI Skills and Pay</h3><p class="small muted">Luke's Chapter 3 project on MRI job postings. Demand, trend, pay and the best skills to learn next.</p></div>
+      <div class="card"><span class="badge-level lvl-guided">Guided</span><h3 style="margin-top:.6rem">Department Performance</h3><p class="small muted">Join exams and QA data. Show throughput, scan time and the cost of scanner downtime.</p></div>
+      <div class="card"><span class="badge-level lvl-solo">Solo</span><h3 style="margin-top:.6rem">Your own capstone</h3><p class="small muted">Pick a solo capstone, write the whole analysis alone, then grade it with the rubric.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <strong>MRI Data Lab</strong><br>
+      A 4-week Python bootcamp for MRI technologists.<br>
+      <span class="small">All data is synthetic. No patient information is used.</span>
+    </div>
+    <div class="small">
+      Lesson order follows <a href="https://www.lukebarousse.com/python" target="_blank" rel="noopener">Python for Data Analytics</a> by Luke Barousse (free videos on YouTube).<br>
+      Built for learning in VS Code. &copy; <span id="year">2026</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data/week1.js"></script>
+<script src="data/week2.js"></script>
+<script src="data/week3.js"></script>
+<script src="data/week4.js"></script>
+<script src="data/projects.js"></script>
+<script src="data/outline.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
